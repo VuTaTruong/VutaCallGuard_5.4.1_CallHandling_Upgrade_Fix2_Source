@@ -1,0 +1,6 @@
+VutaCallGuard 5.2.0 Phase 6 – Integration baseline/audit
+
+This snapshot preserves the latest Phase 5 source tree and documents the verified integration scope.
+It is NOT a completed Phase 6 merge: Phase 1 backup history/preview/safety backup/profile-avatar backup
+features remain unintegrated. No APK build or Android device test was performed.
+Build tooling is missing: no Gradle executable, wrapper scripts or wrapper JAR were found.

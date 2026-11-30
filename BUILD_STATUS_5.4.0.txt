@@ -1,0 +1,15 @@
+VutaCallGuard 5.4.0 – SMS Category Control source update
+
+Implemented:
+- Seven independent SMS category allow/filter switches.
+- Categories default to allow; ON=allow, OFF=filter within VutaCallGuard.
+- Sender and body passed to local category classifier.
+- Existing default SMS application is retained; no SMS default role added.
+
+Validation:
+- Source-level review and ZIP integrity: completed.
+- Android assembleDebug: NOT RUN.
+- Unit tests: NOT RUN.
+- Device tests: NOT RUN.
+
+Reason: Android SDK and system Gradle are unavailable; Gradle wrapper JAR is absent from the supplied source archive. This package is source-only and must not be described as a built APK.

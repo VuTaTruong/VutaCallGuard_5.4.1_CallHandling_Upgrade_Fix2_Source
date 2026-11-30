@@ -1,0 +1,5 @@
+VutaCallGuard 5.2.0 – Phase 7 Quality Audit
+Static source review completed; see PHASE7_QUALITY_AUDIT_VI.md.
+Functional fixes and Android build/device validation have NOT been completed.
+The project currently retains versionName 5.1.3/versionCode 513 until release readiness is established.
+This is a development source snapshot, not a release APK.

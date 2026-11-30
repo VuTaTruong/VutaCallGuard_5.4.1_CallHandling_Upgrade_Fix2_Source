@@ -1,0 +1,49 @@
+VutaCallGuard 5.3.0 – Locale Pass 3
+
+Source status: UPDATED
+Static resource validation: PASSED
+- 29 Android XML resource files parsed successfully.
+- Vietnamese / English string resources: 696 / 696 matching keys.
+- Empty string resources: 0.
+- Kotlin R.string references missing: 0 / 162.
+- String-format placeholder parity errors: 0.
+- MainActivity legacy inline translation maps: removed.
+- Legacy translation-map equivalence check: 0 mismatches.
+- Static tx() literal coverage: 210 / 210.
+
+Kotlin parser check: no syntax-style diagnostics observed; full type-check unavailable without Android/AndroidX dependencies.
+
+APK build: NOT BUILT
+Device test: NOT RUN
+Reason: gradlew and gradle/wrapper/gradle-wrapper.jar are absent; system Gradle and Android SDK are unavailable in the current environment.
+
+Next: complete remaining dynamic strings in background components and saved-history flows, run Gradle build/unit tests with Android SDK 35, then install and verify on real Android devices.
+
+
+VutaCallGuard 5.3.0 – Service & History Pass 4
+Source status: UPDATED
+- Fixed AI high-risk blocking so it cannot bypass the master protection switch.
+- Unified literal LIKE escaping for SMS search/count and history search (% / _ / backslash).
+- Reviewed manifest components, service/worker/receiver behavior, SQLite schema/migrations, backup flow, theme, avatar, PIN and biometric gate.
+- SQLite literal-search checks: PASSED.
+- Runtime Android checks: NOT RUN.
+- APK build: NOT BUILT (Gradle Wrapper JAR, Gradle CLI and Android SDK unavailable).
+See AUDIT_5.3.0_SERVICE_HISTORY_PASS4_VI.md.
+
+VutaCallGuard 5.3.0 – Home Locale Pass 5
+Source status: UPDATED
+- Localized 30 remaining static home-screen titles/descriptions in Vietnamese and English resources.
+- Replaced 3 interpolated count subtitles with formatted Android string resources.
+- Resource validation: 729/729 matching locale keys; no empty or duplicate keys; placeholder parity passed; no missing MainActivity R.string references.
+- UI/device verification: NOT RUN
+- APK build: NOT BUILT (Gradle Wrapper JAR, Gradle CLI and Android SDK unavailable).
+See CHANGELOG_5.3.0_HOME_LOCALE_PASS5_VI.md and AUDIT_5.3.0_HOME_LOCALE_PASS5_VI.md.
+
+VutaCallGuard 5.3.0 – History Locale Pass 6
+Source status: UPDATED
+- Localized saved blocked-call/SMS history types and known policy reasons in both full-history and filtered-search displays.
+- Display-only translation; stored history, search, CSV export, backup, and restore data remain unchanged.
+- VI/EN resources: 748/748 matching keys; all 29 XML resource files parse; no duplicate/empty keys or placeholder parity errors.
+- APK build: NOT BUILT; device tests: NOT RUN (Gradle Wrapper JAR, Gradle CLI, Android SDK unavailable).
+See CHANGELOG_5.3.0_HISTORY_LOCALE_PASS6_VI.md and AUDIT_5.3.0_HISTORY_LOCALE_PASS6_VI.md.
+\nPass 7 (Background Locale): localized Caller Intelligence history display; reviewed receiver/worker notification paths. XML/resource checks and ZIP integrity performed; APK build/device tests not run (toolchain unavailable).\n

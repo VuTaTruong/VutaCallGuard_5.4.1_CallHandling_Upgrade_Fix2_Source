@@ -1,0 +1,6 @@
+VutaCallGuard 5.2.0 – Phase 7 Quality Audit
+
+Completed: static source inspection and prioritized quality findings are documented in PHASE7_QUALITY_AUDIT_VI.md.
+Not completed: functional fixes, Android compilation, unit/instrumentation tests, and device validation.
+Reason: no Gradlew scripts/wrapper JAR or Gradle executable were present; Android SDK availability was not confirmed.
+This package is an audit snapshot, not a release APK and not a claim that Phase 7 is complete.

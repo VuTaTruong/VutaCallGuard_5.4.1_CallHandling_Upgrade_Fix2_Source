@@ -1,0 +1,9 @@
+VutaCallGuard 5.2.0 – Phase 8 build-fix pass 1
+
+Applied fixes for the Kotlin errors provided in the GitHub Actions log:
+- CloudBackupWorker expression-body return error fixed.
+- SpamStore context constructor property fixed.
+- MainActivity action(), section(), and requestNeededPermissions() added.
+- GitHub Actions workflow added with JDK 17, Android SDK 35, Gradle 8.9 (matching AGP 8.7.3).
+
+Not yet confirmed: assembleDebug has NOT been run successfully after these changes in this environment. Push this source to GitHub and inspect the new Actions run. No APK is claimed as built or device-tested.
