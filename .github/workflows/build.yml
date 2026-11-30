@@ -1,0 +1,113 @@
+name: Android Debug APK
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build VutaCallGuard
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      # The project uses Android Gradle Plugin 8.7.3 and Gradle 8.9.
+      - name: Set up Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      # Use the SDK already provisioned on the GitHub-hosted Ubuntu runner.
+      # Install only the SDK packages required by compileSdk 35.
+      - name: Configure Android SDK
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+
+          if [ ! -x "$SDKMANAGER" ]; then
+            SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -type f -name sdkmanager -executable -print -quit 2>/dev/null || true)"
+          fi
+
+          if [ -z "$SDKMANAGER" ] || [ ! -x "$SDKMANAGER" ]; then
+            echo "sdkmanager was not found under $SDK_ROOT" >&2
+            find "$SDK_ROOT" -maxdepth 5 -type f -name sdkmanager -print || true
+            exit 1
+          fi
+
+          {
+            echo "ANDROID_HOME=$SDK_ROOT"
+            echo "ANDROID_SDK_ROOT=$SDK_ROOT"
+            echo "SDKMANAGER=$SDKMANAGER"
+          } >> "$GITHUB_ENV"
+
+          yes | "$SDKMANAGER" --licenses >/dev/null || true
+          "$SDKMANAGER" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Verify build environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          java -version
+          gradle --version
+          "$SDKMANAGER" --list_installed
+
+      - name: Validate Android XML resources
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import sys
+          import xml.etree.ElementTree as ET
+
+          resource_root = pathlib.Path("app/src/main/res")
+          bad_escape = re.compile(r"\\u(?![0-9a-fA-F]{4})")
+          failed = False
+
+          for path in sorted(resource_root.rglob("*.xml")):
+              content = path.read_text(encoding="utf-8")
+              for match in bad_escape.finditer(content):
+                  line = content.count("\n", 0, match.start()) + 1
+                  print(f"Invalid Unicode escape in {path}:{line}", file=sys.stderr)
+                  failed = True
+              try:
+                  ET.fromstring(content)
+              except ET.ParseError as exc:
+                  print(f"Invalid XML in {path}: {exc}", file=sys.stderr)
+                  failed = True
+
+          if failed:
+              sys.exit(1)
+          print("Android XML resources passed basic XML and Unicode-escape checks.")
+          PY
+
+      - name: Build debug APK
+        run: gradle --no-daemon --stacktrace assembleDebug
+
+      - name: Upload debug APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: VutaCallGuard-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
