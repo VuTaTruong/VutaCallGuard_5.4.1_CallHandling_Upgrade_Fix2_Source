@@ -1,0 +1,6 @@
+<resources>
+    <color name="launcher_background">#FFFFFFFF</color>
+    <color name="brand_navy">#142F55</color>
+    <color name="brand_blue">#1D4E89</color>
+    <color name="brand_teal">#00A884</color>
+</resources>

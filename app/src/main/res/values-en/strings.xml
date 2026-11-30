@@ -1,0 +1,761 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VutaCallGuard</string>
+    <string name="device_admin_label">VutaCallGuard – Lock screen</string>
+    <string name="device_admin_description">Allows the user to lock the device screen from VutaCallGuard.</string>
+    <string name="notification_incoming_sms_channel">Incoming messages</string>
+    <string name="notification_sms_risk_title">SMS alert: %1$s • %2$s</string>
+    <string name="notification_sms_risk_short">Risk score %1$d/100. Review before taking action.</string>
+    <string name="notification_sms_risk_big">Risk score: %1$d/100\nVutaCallGuard detected a signal that needs review. Open the app to inspect the message. Do not open links or share an OTP before verification.</string>
+    <string name="notification_usage_channel">Usage time alert</string>
+    <string name="notification_usage_title">You have been using your phone for a while</string>
+    <string name="notification_usage_text">Daily usage time has exceeded %1$d hours.</string>
+    <string name="audit_call_screening">Call screening</string>
+    <string name="audit_sms_role">SMS role</string>
+    <string name="audit_contacts">Contacts</string>
+    <string name="audit_notifications">Notifications</string>
+    <string name="audit_auto_protection">Automatic protection</string>
+    <string name="audit_admin_lock">Administrator lock</string>
+    <string name="audit_role_granted">Role granted</string>
+    <string name="audit_call_role_missing">Not set as the call screening app</string>
+    <string name="audit_sms_role_missing">Not set as the default SMS app</string>
+    <string name="audit_permission_granted">Permission granted</string>
+    <string name="audit_contacts_missing">Permission not granted; contact features are limited</string>
+    <string name="audit_notifications_allowed">Notifications are allowed</string>
+    <string name="audit_notifications_disabled">Notifications are disabled or permission has not been granted</string>
+    <string name="audit_enabled">Enabled</string>
+    <string name="audit_user_disabled">Protection was turned off by the user</string>
+    <string name="audit_pin_enabled">Administrator PIN is enabled</string>
+    <string name="audit_pin_missing">Administrator PIN is not configured</string>
+    <string name="caller_reason_hidden">Caller ID is unavailable</string>
+    <string name="caller_reason_emergency">Emergency number</string>
+    <string name="caller_reason_vip">Priority contact</string>
+    <string name="caller_reason_blocked">Number is on the blocklist</string>
+    <string name="caller_reason_prefix">Matches prefix rule %1$s</string>
+    <string name="caller_reason_unusual">Unusual phone number format</string>
+    <string name="caller_reason_no_signal">No local risk signals found</string>
+    <string name="sms_reason_otp">Mentions an OTP or verification code</string>
+    <string name="sms_reason_money">Requests a money transfer or payment</string>
+    <string name="sms_reason_account">Creates pressure to verify or unlock an account</string>
+    <string name="sms_reason_reward">Urges the recipient to claim a prize or refund</string>
+    <string name="sms_reason_authority">May impersonate a government authority</string>
+    <string name="sms_reason_apk">Requests installation of an APK file</string>
+    <string name="sms_reason_url">Message contains a link that needs review</string>
+    <string name="sms_reason_url_apk">Link appears to point to an APK file</string>
+    <string name="sms_reason_no_signal">No common scam pattern detected by the local rules</string>
+    <string name="usage_duration_hours_minutes">%1$d hr %2$d min</string>
+    <string name="usage_duration_minutes">%1$d min</string>
+    <string name="usage_report_title">Usage report</string>
+    <string name="usage_from">From</string>
+    <string name="usage_to">To</string>
+    <string name="usage_total">Total usage</string>
+    <string name="usage_night">Night-time usage</string>
+    <string name="usage_unlocks">Device unlocks</string>
+    <string name="usage_incoming">Incoming calls</string>
+    <string name="usage_outgoing">Outgoing calls</string>
+    <string name="usage_missed">Missed calls</string>
+    <string name="usage_blocked">Blocked calls</string>
+    <string name="usage_call_total_seconds">Total call time (seconds)</string>
+    <string name="usage_call_average_seconds">Average call duration (seconds)</string>
+    <string name="usage_apps">Apps</string>
+    <string name="usage_time">Time</string>
+    <string name="usage_launches">Launches</string>
+    <string name="usage_day">Date</string>
+    <string name="usage_daily_time">Usage time</string>
+    <string name="usage_phone">Phone number</string>
+    <string name="usage_name">Name</string>
+    <string name="usage_call_count">Call count</string>
+    <string name="usage_duration_seconds">Duration (seconds)</string>
+    <string name="tx_b0f791f3cef4" formatted="false">10-digit recovery code</string>
+    <string name="tx_1be1ac6935f3" formatted="false">Last 30 days</string>
+    <string name="tx_d33aad0952e0" formatted="false">50 most recent calls</string>
+    <string name="tx_442aa399e902" formatted="false">Last 7 days</string>
+    <string name="tx_bb5b6f98b66f" formatted="false">AI Caller Intelligence</string>
+    <string name="tx_c81eb67b1b8c" formatted="false">Add blocked prefix</string>
+    <string name="tx_b206f6d8c0f1" formatted="false">Administrator PIN disabled</string>
+    <string name="tx_4b0cdb92ff64" formatted="false">Administrator PIN required</string>
+    <string name="tx_93d7bfc0b55a" formatted="false">Administrator PIN saved</string>
+    <string name="tx_0708528b4d6c" formatted="false">Administrator authentication</string>
+    <string name="tx_44a57b22e03d" formatted="false">Alert</string>
+    <string name="tx_7803059dabfc" formatted="false">All granted</string>
+    <string name="tx_a76627a97b23" formatted="false">Android requires Usage Access for VutaCallGuard. This permission is used to calculate app usage time and the number of unlocks.</string>
+    <string name="tx_de4a48cec711" formatted="false">Anti-Tampering</string>
+    <string name="tx_b0d015fdadc3" formatted="false">App lock</string>
+    <string name="tx_2513e94e1c58" formatted="false">App security</string>
+    <string name="tx_d43fb8a961ff" formatted="false">App settings</string>
+    <string name="tx_5c67505d209f" formatted="false">Appearance / Theme</string>
+    <string name="tx_0fc2b390a6bc" formatted="false">Are you sure you want to delete all blocked history? This action cannot be undone.</string>
+    <string name="tx_2212860e3e2d" formatted="false">Authenticate</string>
+    <string name="tx_fc6a54d85366" formatted="false">Authentication method</string>
+    <string name="tx_3dadeedf4c21" formatted="false">Automatic backup</string>
+    <string name="tx_9d4289bd5d9a" formatted="false">Automatic backup settings</string>
+    <string name="tx_5abf212f48b9" formatted="false">Avatar updated</string>
+    <string name="tx_02a2840b598b" formatted="false">Back up now</string>
+    <string name="tx_ccfca9714f9b" formatted="false">Back up only on Wi-Fi</string>
+    <string name="tx_6e51b5161121" formatted="false">Back up to Drive now</string>
+    <string name="tx_24ce40d51869" formatted="false">Back up to a file</string>
+    <string name="tx_0076967a94f3" formatted="false">Backup &amp; restore</string>
+    <string name="tx_cea8a0d690fc" formatted="false">Backup status</string>
+    <string name="tx_1c24ea140883" formatted="false">Biometrics</string>
+    <string name="tx_29572abace53" formatted="false">Biometrics are not supported or have not been set up on this device.</string>
+    <string name="tx_7fbed8235f28" formatted="false">Block contacts</string>
+    <string name="tx_d7e7a0fbf624" formatted="false">Block selected</string>
+    <string name="tx_fb0abe30db29" formatted="false">Blocked call handling</string>
+    <string name="tx_35ec7176540c" formatted="false">No contacts selected.</string>
+    <string name="tx_de848981105b" formatted="false">Are you sure you want to delete all blocked history? This action cannot be undone.</string>
+    <string name="tx_e56d6b3205a3" formatted="false">You must create an administrator PIN before changing protection settings.</string>
+    <string name="tx_691cdba31216" formatted="false">CALL &amp; MESSAGE PROTECTION</string>
+    <string name="tx_4d1b27aaa58f" formatted="false">App security</string>
+    <string name="tx_91e15ef598b2" formatted="false">Automatic protection</string>
+    <string name="tx_50549052969f" formatted="false">Enable Smart Automation</string>
+    <string name="tx_d1f7d280c2a4" formatted="false">Enable VutaCallGuard Family</string>
+    <string name="tx_450f649714b2" formatted="false">Enable extended-usage alerts</string>
+    <string name="tx_eaaeb91f3b6d" formatted="false">Enable protection schedule</string>
+    <string name="tx_31d6bf799609" formatted="false">Enable automatic backup</string>
+    <string name="tx_dd459b4d8085" formatted="false">Start: %02d:%02d</string>
+    <string name="tx_6f045563ce92" formatted="false">Blocked</string>
+    <string name="tx_2dac5991a051" formatted="false">Rejected</string>
+    <string name="tx_69a47c77d444" formatted="false">Unblock</string>
+    <string name="tx_931b65217716" formatted="false">Unblock all</string>
+    <string name="tx_891e7cab60e2" formatted="false">SMS filter</string>
+    <string name="tx_9ef8c59811f6" formatted="false">CALL &amp; MESSAGE PROTECTION</string>
+    <string name="tx_12443639d4fc" formatted="false">CALL MANAGEMENT / Smart Call Control</string>
+    <string name="tx_6374a9176f5f" formatted="false">Call Log read permission has not been granted.</string>
+    <string name="tx_4da6b81d3387" formatted="false">Call log</string>
+    <string name="tx_66a2ff1c2227" formatted="false">Call recording – Android compatibility</string>
+    <string name="tx_19766ed6ccb2" formatted="false">Cancel</string>
+    <string name="tx_f1a437f57c95" formatted="false">Allowed</string>
+    <string name="tx_a9cae31e5379" formatted="false">Choose Drive folder</string>
+    <string name="tx_b939e4273fb5" formatted="false">Choose a folder and set a backup password first</string>
+    <string name="tx_2757ccf4f65e" formatted="false">Choose appearance</string>
+    <string name="tx_bba5b40bdd28" formatted="false">Choose language</string>
+    <string name="tx_d34f4e9d0ed1" formatted="false">Choose list type</string>
+    <string name="tx_002c1f583f54" formatted="false">Interval</string>
+    <string name="tx_3f9d6a2aeaf4" formatted="false">No call data. Check the Call Log permission.</string>
+    <string name="tx_1557668328da" formatted="false">No blocked items yet.</string>
+    <string name="tx_7d87128c6307" formatted="false">No messages.</string>
+    <string name="tx_203c0fe0ba07" formatted="false">Not granted</string>
+    <string name="tx_f3743a06ac9e" formatted="false">Not connected</string>
+    <string name="tx_449993c1e686" formatted="false">Call Log read permission has not been granted.</string>
+    <string name="tx_16852c2ecdc3" formatted="false">Block contacts</string>
+    <string name="tx_542ae3ebf91f" formatted="false">Blocked manually</string>
+    <string name="tx_67715022fa77" formatted="false">Block numbers outside contacts</string>
+    <string name="tx_9124799a1517" formatted="false">Block anonymous numbers</string>
+    <string name="tx_a0de37610a24" formatted="false">Block by phone number prefix</string>
+    <string name="tx_5b6e80a090c6" formatted="false">Block all (${contacts.size})</string>
+    <string name="tx_5edb41d609a4" formatted="false">Block selected</string>
+    <string name="tx_6b484b37bd3f" formatted="false">Only block when this option is enabled</string>
+    <string name="tx_c2630d91a40f" formatted="false">Silence ringtone only</string>
+    <string name="tx_bebb71431cb3" formatted="false">Only accept calls from parent-approved contacts</string>
+    <string name="tx_59ba3006a975" formatted="false">Back up only on Wi-Fi</string>
+    <string name="tx_495dd65c6cfb" formatted="false">Show important messages only</string>
+    <string name="tx_8af17bba8106" formatted="false">Only the VutaCallGuard copy will be deleted. Original SMS messages will not change.</string>
+    <string name="tx_06a40caae08b" formatted="false">Only the VutaCallGuard copy will be deleted. Original messages in your messaging app will not be affected.</string>
+    <string name="tx_9aa5344fff74" formatted="false">Choose / change avatar</string>
+    <string name="tx_bddd68b26697" formatted="false">Choose how incoming calls are handled. VIP and emergency numbers are prioritized.</string>
+    <string name="tx_cf45fc866c88" formatted="false">Select data to delete</string>
+    <string name="tx_1be77383f85c" formatted="false">Choose appearance</string>
+    <string name="tx_a7055cb916f0" formatted="false">Choose list type</string>
+    <string name="tx_65231294efbd" formatted="false">Choose language</string>
+    <string name="tx_906d0d3ea1c6" formatted="false">Select from contacts</string>
+    <string name="tx_956abcbc004e" formatted="false">Choose Drive folder</string>
+    <string name="tx_57490d46284e" formatted="false">Owner: Truong Anh Vu</string>
+    <string name="tx_db908118a579" formatted="false">Owner: Truong Anh Vu</string>
+    <string name="tx_7d9eb7acb13e" formatted="false">Close</string>
+    <string name="tx_368bcd862754" formatted="false">Connect Google Drive folder</string>
+    <string name="tx_8d13eaa2a846" formatted="false">Contacts access permission is missing.</string>
+    <string name="tx_31fbef162594" formatted="false">Continue</string>
+    <string name="tx_a5b73f250e3c" formatted="false">Calls</string>
+    <string name="tx_c70d3ea48968" formatted="false">Other call</string>
+    <string name="tx_b095fcb08e60" formatted="false">Missed call</string>
+    <string name="tx_97565cfaad3f" formatted="false">Outgoing call</string>
+    <string name="tx_c663eecbbaaf" formatted="false">Outgoing calls: Android does not allow ordinary apps to arbitrarily block outgoing calls. This version provides guidance only and does not simulate call blocking.</string>
+    <string name="tx_589191d7c678" formatted="false">Incoming call</string>
+    <string name="tx_70dac96e3961" formatted="false">SETTINGS &amp; SECURITY</string>
+    <string name="tx_7c0568dac28d" formatted="false">Automatic backup settings</string>
+    <string name="tx_00643ca918c8" formatted="false">App settings</string>
+    <string name="tx_e121f9888c4c" formatted="false">Blocked call behavior</string>
+    <string name="tx_a7acbcf4907d" formatted="false">Alert</string>
+    <string name="tx_62bfa29377fa" formatted="false">Time alert</string>
+    <string name="tx_260c97676eec" formatted="false">Usage time alert</string>
+    <string name="tx_54de95e6c798" formatted="false">Grant Call Log permission, then reopen Usage statistics.</string>
+    <string name="tx_df2121425a0a" formatted="false">Grant missing permissions</string>
+    <string name="tx_fb85dec7c75b" formatted="false">Grant Usage Access</string>
+    <string name="tx_751596558684" formatted="false">Choose a folder and set a backup password first</string>
+    <string name="tx_e90ee46f3327" formatted="false">Administrator PIN required</string>
+    <string name="tx_08cbdb504b96" formatted="false">Security setup required</string>
+    <string name="tx_ce0d1019211b" formatted="false">Daily hour limit (e.g. 5)</string>
+    <string name="tx_9869a2a90a2b" formatted="false">Allowlist / VIP</string>
+    <string name="tx_b7be68e4d3d3" formatted="false">Blocklist</string>
+    <string name="tx_c0d55670f085" formatted="false">The list is empty.</string>
+    <string name="tx_60acc53f13a5" formatted="false">Dark</string>
+    <string name="tx_3f4b32a4ddd5" formatted="false">Device administrator access is not enabled.</string>
+    <string name="tx_c43c77ee141d" formatted="false">Enable VutaCallGuard Family</string>
+    <string name="tx_8fac6ecea937" formatted="false">Enable automatic backup</string>
+    <string name="tx_f71de72b790f" formatted="false">Enable extended-usage alerts</string>
+    <string name="tx_afd1e108bea5" formatted="false">Enable protection schedule</string>
+    <string name="tx_ba118bf7fc9c" formatted="false">English</string>
+    <string name="tx_f246c76813b8" formatted="false">Enter PIN</string>
+    <string name="tx_963d95e24677" formatted="false">Enter a phone number, name or SMS content</string>
+    <string name="tx_4003d64a05c4" formatted="false">Enter your PIN to continue</string>
+    <string name="tx_556d19d720a5" formatted="false">Export report</string>
+    <string name="tx_09d6761cc79b" formatted="false">Family dashboard</string>
+    <string name="tx_6d0870f98e8f" formatted="false">Family dashboard</string>
+    <string name="tx_4d4b04bd2e77" formatted="false">Filter SMS from blocked numbers</string>
+    <string name="tx_cafa4f2cddca" formatted="false">Filter SMS from hidden numbers</string>
+    <string name="tx_de992858f1ed" formatted="false">Filter SMS from numbers not in contacts</string>
+    <string name="tx_0371d2c5855c" formatted="false">Fingerprint / Biometrics</string>
+    <string name="tx_6f4f30c39921" formatted="false">Call recording – Android compatibility</string>
+    <string name="tx_0813b59ef278" formatted="false">Appearance</string>
+    <string name="tx_70c0ee9d16bf" formatted="false">Appearance / Theme</string>
+    <string name="tx_f511888c4249" formatted="false">Daily hour limit (e.g. 5)</string>
+    <string name="tx_4e5bda35e79b" formatted="false">Daily limit in minutes (0 = unlimited)</string>
+    <string name="tx_d064360df708" formatted="false">Time limits and quiet hours are configuration/reminders. Enforcing limits on other apps requires Usage Access and an Accessibility or device-management mechanism; this version does not lock other apps.</string>
+    <string name="tx_19fdf87d1f8f" formatted="false">Quiet hours start: %02d:%02d</string>
+    <string name="tx_e120ce809121" formatted="false">Quiet hours end: %02d:%02d</string>
+    <string name="tx_3cee220ed09a" formatted="false">Grant Usage Access</string>
+    <string name="tx_21d96d224ade" formatted="false">Grant missing permissions</string>
+    <string name="tx_0d43aaade134" formatted="false">Connect a Google Drive folder first</string>
+    <string name="tx_e6edc1f9d6cc" formatted="false">Add a parent or emergency contact first</string>
+    <string name="tx_7c837100a0fc" formatted="false">Create a PIN before viewing private logs or changing settings.</string>
+    <string name="tx_01682a0d1afd" formatted="false">Set VutaCallGuard as the default SMS app first.</string>
+    <string name="tx_e6747a82b6dd" formatted="false">Today</string>
+    <string name="tx_c6cecdedd703" formatted="false">Restrict unknown numbers during scheduled hours</string>
+    <string name="tx_5a7a482c50ab" formatted="false">User profile</string>
+    <string name="tx_0a89bb503100" formatted="false">SMS inbox</string>
+    <string name="tx_c0281a2798a9" formatted="false">SMS inbox (private copy)</string>
+    <string name="tx_74fcd3522be7" formatted="false">Cancel</string>
+    <string name="tx_6f45b0005e3b" formatted="false">Interval</string>
+    <string name="tx_4bc5afd8f954" formatted="false">Invalid recovery code or new PIN</string>
+    <string name="tx_7c2d63bcd88e" formatted="false">Lock screen</string>
+    <string name="tx_56a4e9f081b4" formatted="false">Lock the screen now?</string>
+    <string name="tx_60b94fbac861" formatted="false">VutaCallGuard administrator lock</string>
+    <string name="tx_8f042ef61a16" formatted="false">App lock</string>
+    <string name="tx_c652d9c04f95" formatted="false">Restore</string>
+    <string name="tx_3104f469b5f4" formatted="false">Recover PIN</string>
+    <string name="tx_9e344daf8bd2" formatted="false">Restore administrator access</string>
+    <string name="tx_a9fafcfb249b" formatted="false">Restore completed</string>
+    <string name="tx_2483e4e990e6" formatted="false">Restore from file</string>
+    <string name="tx_e23f0230f67a" formatted="false">No incoming calls.</string>
+    <string name="tx_234a6f908374" formatted="false">No call records.</string>
+    <string name="tx_3edf798d7159" formatted="false">Contacts access permission is missing.</string>
+    <string name="tx_00d900e3c405" formatted="false">Not in contacts</string>
+    <string name="tx_bfac0574180c" formatted="false">Unable to grant folder access</string>
+    <string name="tx_b6a03ca98260" formatted="false">Unable to save settings</string>
+    <string name="tx_86c2960b1269" formatted="false">Unable to open destination file</string>
+    <string name="tx_50b2d57f7232" formatted="false">Unable to save image</string>
+    <string name="tx_14abc71abc3f" formatted="false">Unable to manage hidden phone numbers.</string>
+    <string name="tx_cfd60a0d2486" formatted="false">Unable to create report</string>
+    <string name="tx_6e59cc920fc8" formatted="false">Unable to read the call log on this device.</string>
+    <string name="tx_f0db8c697d66" formatted="false">No phone numbers found in contacts.</string>
+    <string name="tx_e4bc096fc15b" formatted="false">Unable to read file</string>
+    <string name="tx_7061e3df069c" formatted="false">Kiểm tra quyền và trạng thái bảo vệ</string>
+    <string name="tx_d1cbb836f609" formatted="false">Connect Google Drive folder</string>
+    <string name="tx_f640557b6f38" formatted="false">Search results</string>
+    <string name="tx_006e7c2505e2" formatted="false">End: %02d:%02d</string>
+    <string name="tx_a4fe65264ef7" formatted="false">Language</string>
+    <string name="tx_73b6e48a1b55" formatted="false">Later</string>
+    <string name="tx_dbcd5e7bb7a0" formatted="false">Light</string>
+    <string name="tx_12062bdd5e3e" formatted="false">Approved child contacts</string>
+    <string name="tx_8e7747405550" formatted="false">Liên hệ được duyệt, giờ nghỉ, giới hạn và SOS</string>
+    <string name="tx_24e14c31d9f5" formatted="false">Parent-approved contacts</string>
+    <string name="tx_f59d9abe42b6" formatted="false">Lock screen</string>
+    <string name="tx_a4eca863a2d6" formatted="false">Lock the screen now?</string>
+    <string name="tx_414a30625345" formatted="false">Log analytics</string>
+    <string name="tx_e91f26c04ae9" formatted="false">Save</string>
+    <string name="tx_dbfa1230e9c4" formatted="false">Store this code safely. It is shown only once:\n\n$code\n\nGenerating a new code will invalidate the old one.</string>
+    <string name="tx_48ee3bfe58c4" formatted="false">Save changes</string>
+    <string name="tx_496b1e902b96" formatted="false">Protection schedule &amp; night profile</string>
+    <string name="tx_0bc05efdb924" formatted="false">Protection schedule / night profile</string>
+    <string name="tx_d75f3f20eec0" formatted="false">Blocked history</string>
+    <string name="tx_45408219768f" formatted="false">Filter SMS from hidden numbers</string>
+    <string name="tx_8fab907a4dfd" formatted="false">Filter SMS from numbers not in contacts</string>
+    <string name="tx_13d524a9109b" formatted="false">Filter SMS from blocked numbers</string>
+    <string name="tx_cefd01161c7a" formatted="false">Filter numbers not in contacts</string>
+    <string name="tx_5a23444828db" formatted="false">Manage</string>
+    <string name="tx_24744ebbb979" formatted="false">Manage SMS</string>
+    <string name="tx_30ab278f048e" formatted="false">10-digit recovery code</string>
+    <string name="tx_8b16ad1f9158" formatted="false">PIN recovery code</string>
+    <string name="tx_3e842410da13" formatted="false">The recovery code can only be used once.</string>
+    <string name="tx_ad08fa528df7" formatted="false">Invalid recovery code or new PIN</string>
+    <string name="tx_0962b45f443b" formatted="false">Backup password (at least 8 characters)</string>
+    <string name="tx_60ab929f53f3" formatted="false">Open settings</string>
+    <string name="tx_ea70dec418f9" formatted="false">Open security settings</string>
+    <string name="tx_0bc05670cb42" formatted="false">Open permission settings</string>
+    <string name="tx_73102cd8e69d" formatted="false">Unlock</string>
+    <string name="tx_b22fca66a754" formatted="false">Unlock VutaCallGuard</string>
+    <string name="tx_a069f9519acd" formatted="false">LOGS &amp; MESSAGES</string>
+    <string name="tx_4922789ec3d2" formatted="false">Name or note</string>
+    <string name="tx_02a05637764a" formatted="false">New PIN (4–6 digits)</string>
+    <string name="tx_f1231b2c9aa2" formatted="false">Language</string>
+    <string name="tx_7d58aa710222" formatted="false">Language</string>
+    <string name="tx_b4c17b84570a" formatted="false">Enter PIN</string>
+    <string name="tx_cb829008405a" formatted="false">Enter your PIN or authenticate with biometrics to continue</string>
+    <string name="tx_e05b1624947e" formatted="false">Enter your PIN to continue</string>
+    <string name="tx_91ffb5b24e8f" formatted="false">Re-enter PIN</string>
+    <string name="tx_a913d02f1a34" formatted="false">Enter backup password</string>
+    <string name="tx_00de0369eebb" formatted="false">Enter a phone number, name or SMS content</string>
+    <string name="tx_7b7e5f3f598d" formatted="false">Call log</string>
+    <string name="tx_4918b1f3719a" formatted="false">No call data. Check the Call Log permission.</string>
+    <string name="tx_4f8ba02e4cca" formatted="false">No contacts selected.</string>
+    <string name="tx_8e3f31496caf" formatted="false">No phone numbers found in contacts.</string>
+    <string name="tx_768901e5bf13" formatted="false">Only accept calls from parent-approved contacts</string>
+    <string name="tx_4d77d67473dc" formatted="false">Only the VutaCallGuard copy will be deleted. Original SMS messages will not change.</string>
+    <string name="tx_0973871e8676" formatted="false">Only the VutaCallGuard copy will be deleted. Original messages in your messaging app will not be affected.</string>
+    <string name="tx_235e8c400f02" formatted="false">Open permission settings</string>
+    <string name="tx_7f16333e7e9e" formatted="false">Open security settings</string>
+    <string name="tx_ca381c1e76e6" formatted="false">Open settings</string>
+    <string name="tx_f7c287bc9747" formatted="false">PIN &amp; biometrics</string>
+    <string name="tx_b77575c1be0a" formatted="false">PIN and biometrics enabled</string>
+    <string name="tx_6f98df085d4d" formatted="false">New PIN (4–6 digits)</string>
+    <string name="tx_df96063fb0b0" formatted="false">Parent PIN</string>
+    <string name="tx_9930e14eaa07" formatted="false">Administrator PIN</string>
+    <string name="tx_f73ee49e34df" formatted="false">PIN recovery code</string>
+    <string name="tx_addd9d0383d5" formatted="false">Parent PIN</string>
+    <string name="tx_19ce71cc9421" formatted="false">Version 5.3.0 • Google Backup</string>
+    <string name="tx_45163eb9fe60" formatted="false">Version 5.3.0 • SMS &amp; Call Protection</string>
+    <string name="tx_306f1bb20677" formatted="false">Phone number</string>
+    <string name="tx_431642fecb1c" formatted="false">Call analytics</string>
+    <string name="tx_12f37af09baa" formatted="false">Phân tích dấu hiệu lừa đảo và URL trong SMS</string>
+    <string name="tx_ab231409c4e5" formatted="false">Log analytics</string>
+    <string name="tx_9feb2b9a837a" formatted="false">Authentication method</string>
+    <string name="tx_4f72599b44b8" formatted="false">Privacy first • Smart protection</string>
+    <string name="tx_c8cbb3d2cc03" formatted="false">Protection schedule / night profile</string>
+    <string name="tx_9e0bd69f0b94" formatted="false">CALL MANAGEMENT / Smart Call Control</string>
+    <string name="tx_068f010327b7" formatted="false">LIST MANAGEMENT</string>
+    <string name="tx_147dfa4e5b14" formatted="false">Rules are evaluated when a call arrives. VIP and emergency numbers remain prioritized.</string>
+    <string name="tx_15a17ad96051" formatted="false">Prefix rules</string>
+    <string name="tx_7a2f014fd79a" formatted="false">SMS &amp; call log permissions</string>
+    <string name="tx_1a354532df65" formatted="false">Device administrator access is not enabled.</string>
+    <string name="tx_37c284991268" formatted="false">App permissions</string>
+    <string name="tx_93d18433f05a" formatted="false">Manage</string>
+    <string name="tx_5a39ed6dcb43" formatted="false">Manage SMS</string>
+    <string name="tx_d3c20f0eba9b" formatted="false">Quản lý trẻ em / Family</string>
+    <string name="tx_f5a9287c2210" formatted="false">Re-enter PIN</string>
+    <string name="tx_cce7739764b8" formatted="false">Recover PIN</string>
+    <string name="tx_bda81059fc29" formatted="false">Reject calls</string>
+    <string name="tx_a76e13b98392" formatted="false">Restore</string>
+    <string name="tx_8b44edd664fa" formatted="false">Restore administrator access</string>
+    <string name="tx_d054b6105189" formatted="false">Restore completed</string>
+    <string name="tx_56224400856f" formatted="false">Restore from file</string>
+    <string name="tx_ccec2c743e16" formatted="false">SMART CALL CONTROL</string>
+    <string name="tx_eb25dd679456" formatted="false">SMART CALL FIREWALL</string>
+    <string name="tx_a37f51b4dae8" formatted="false">SMART PROTECTION 4.2</string>
+    <string name="tx_916cfa6cf290" formatted="false">SMS &amp; call log permissions</string>
+    <string name="tx_19ca736ca4ce" formatted="false">SMS Scam Detection</string>
+    <string name="tx_f26141c1a62a" formatted="false">SMS filter</string>
+    <string name="tx_55ff01382374" formatted="false">SMS inbox (private copy)</string>
+    <string name="tx_adb7070142a1" formatted="false">Sent SMS</string>
+    <string name="tx_2b3a539ccb57" formatted="false">Received SMS</string>
+    <string name="tx_f8df2bea26dc" formatted="false">SOS</string>
+    <string name="tx_ee929a8b4663" formatted="false">Backup &amp; restore</string>
+    <string name="tx_d4c791de9c16" formatted="false">Back up to Drive now</string>
+    <string name="tx_83f7f675515c" formatted="false">Back up now</string>
+    <string name="tx_ce3f439f84df" formatted="false">Back up to a file</string>
+    <string name="tx_28fc6ed2d4c0" formatted="false">Automatic backup</string>
+    <string name="tx_1509f561f241" formatted="false">Save</string>
+    <string name="tx_dd0ae7a5cbcf" formatted="false">Save changes</string>
+    <string name="tx_b5c120b316c2" formatted="false">Saved</string>
+    <string name="tx_49c266baaaa7" formatted="false">Search</string>
+    <string name="tx_97be6c6051ef" formatted="false">Search &amp; filter history</string>
+    <string name="tx_89ae5fd206d4" formatted="false">Search across the app</string>
+    <string name="tx_6731028874a5" formatted="false">Search by name or phone number</string>
+    <string name="tx_4ee03cf42b8e" formatted="false">Search by number or SMS content</string>
+    <string name="tx_b1da77b59a82" formatted="false">Search contact name or phone number...</string>
+    <string name="tx_0f2faa3a0e1d" formatted="false">Search phone number or reason</string>
+    <string name="tx_e978b00de465" formatted="false">Search results</string>
+    <string name="tx_10d6e2392b1c" formatted="false">Security Center</string>
+    <string name="tx_a1ab34cd30b2" formatted="false">Security Dashboard</string>
+    <string name="tx_2a4c308a7d1a" formatted="false">Security setup required</string>
+    <string name="tx_28a876a48aff" formatted="false">Select data to delete</string>
+    <string name="tx_8ab561a206e4" formatted="false">Set up PIN</string>
+    <string name="tx_d87b31debff4" formatted="false">Show important messages only</string>
+    <string name="tx_c495f979f1f9" formatted="false">Silence ringtone only</string>
+    <string name="tx_f06dfba4c769" formatted="false">Smart Automation</string>
+    <string name="tx_4140b304d4aa" formatted="false">Switched to PIN only</string>
+    <string name="tx_b0459211f9f7" formatted="false">System default</string>
+    <string name="tx_1803f8e925b0" formatted="false">Call screening</string>
+    <string name="tx_8f0c677d1854" formatted="false">Light</string>
+    <string name="tx_922e13fd963f" formatted="false">Light, dark or system default</string>
+    <string name="tx_5f382a957510" formatted="false">Phone number</string>
+    <string name="tx_86ac231719c0" formatted="false">Phone number (optional)</string>
+    <string name="tx_15f80f78d46e" formatted="false">PERMISSIONS</string>
+    <string name="tx_1ca7a883ec27" formatted="false">DEVELOPER INFORMATION</string>
+    <string name="tx_86acffc10bce" formatted="false">The device will lock its screen. Unlock it using your Android security method.</string>
+    <string name="tx_406c88b78fe7" formatted="false">The file was decrypted and its structure is valid. Restoring will replace the current lists and history. Continue?</string>
+    <string name="tx_b6bd25f93b9a" formatted="false">The list is empty.</string>
+    <string name="tx_5b544119c869" formatted="false">The recovery code can only be used once.</string>
+    <string name="tx_5f22fef2fcf0" formatted="false">System default</string>
+    <string name="tx_e08e38d426d1" formatted="false">Biometrics are not supported or have not been set up on this device.</string>
+    <string name="tx_83d79a82cde6" formatted="false">The device will lock its screen. Unlock it using your Android security method.</string>
+    <string name="tx_19db4c5446cf" formatted="false">Set up PIN</string>
+    <string name="tx_6fc16346ad01" formatted="false">Settings have not been changed.</string>
+    <string name="tx_45b06477dabe" formatted="false">Secure app lock</string>
+    <string name="tx_a0a005b779e2" formatted="false">Add number manually</string>
+    <string name="tx_5a02178c5c14" formatted="false">Add blocked prefix</string>
+    <string name="tx_ea44767e2574" formatted="false">PERSONAL INFORMATION</string>
+    <string name="tx_5672d0592db7" formatted="false">Information is stored on this device. Your avatar does not replace the official VutaCallGuard logo.</string>
+    <string name="tx_15d2528df020" formatted="false">Folder: </string>
+    <string name="tx_781660ae4e44" formatted="false">Daily / weekly / monthly log statistics</string>
+    <string name="tx_f2a0f6872241" formatted="false">Usage statistics</string>
+    <string name="tx_6f9f69c6f642" formatted="false">Usage &amp; call statistics</string>
+    <string name="tx_ced3e8e84575" formatted="false">Phone, app and call usage time</string>
+    <string name="tx_c7c9fc5a18c7" formatted="false">Duration:</string>
+    <string name="tx_51b1c31ce000" formatted="false">Time alert</string>
+    <string name="tx_b69e02606239" formatted="false">Default messaging app</string>
+    <string name="tx_690829f87a10" formatted="false">Vietnamese</string>
+    <string name="tx_c32ac9679df3" formatted="false">Vietnamese and English</string>
+    <string name="tx_87a7ae881fae" formatted="false">Continue</string>
+    <string name="tx_17e897167b30" formatted="false">All time</string>
+    <string name="tx_1ae0ffb84596" formatted="false">Backup status</string>
+    <string name="tx_06f0e210b27d" formatted="false">Turn off</string>
+    <string name="tx_2c3c803f2ee1" formatted="false">Display name</string>
+    <string name="tx_eaaab7c0d002" formatted="false">Tên hiển thị, số liên hệ và ảnh đại diện cá nhân</string>
+    <string name="tx_be3ea6c7cdb4" formatted="false">Name or note</string>
+    <string name="tx_bbe474929499" formatted="false">Search</string>
+    <string name="tx_9d7af106a18b" formatted="false">Search &amp; filter history</string>
+    <string name="tx_0000cbd4d157" formatted="false">Search across the app</string>
+    <string name="tx_594bbd17aeda" formatted="false">Search and filter by type and date</string>
+    <string name="tx_e68de81a0af6" formatted="false">Search phone number or reason</string>
+    <string name="tx_e619e13ec145" formatted="false">Search by number or SMS content</string>
+    <string name="tx_0dd6975f8991" formatted="false">Search by name or phone number</string>
+    <string name="tx_1cafe8f9a32b" formatted="false">Search contact name or phone number...</string>
+    <string name="tx_078ce954e123" formatted="false">Tình trạng quyền, bảo vệ và sự kiện an ninh</string>
+    <string name="tx_3973b04399b0" formatted="false">Customize your profile</string>
+    <string name="tx_49c73a3150d7" formatted="false">All</string>
+    <string name="tx_3286064e94ab" formatted="false">Turn off</string>
+    <string name="tx_9258fcd84a59" formatted="false">Disable the administrator PIN lock? Security actions will no longer be protected by a PIN until it is configured again.</string>
+    <string name="tx_d9b810bd05ba" formatted="false">File is too large (maximum 100 MB)</string>
+    <string name="tx_035937df3a46" formatted="false">AES-GCM encrypted backup</string>
+    <string name="tx_380d3b357ec0" formatted="false">The file was decrypted and its structure is valid. Restoring will replace the current lists and history. Continue?</string>
+    <string name="tx_4ac2d2671b2f" formatted="false">Dark</string>
+    <string name="tx_b80365e215f6" formatted="false">PROTECTION OVERVIEW</string>
+    <string name="tx_0e4bcd2fca69" formatted="false">Tổng quan trạng thái bảo vệ, cuộc gọi, SMS và cảnh báo</string>
+    <string name="tx_7614470cc3b6" formatted="false">Reject calls</string>
+    <string name="tx_04dcc0445453" formatted="false">Reject or silence calls</string>
+    <string name="tx_232d25a69d04" formatted="false">Automatically toggle protection by time</string>
+    <string name="tx_227c4b9ecc78" formatted="false">Tự động hạn chế số lạ theo khung giờ</string>
+    <string name="tx_5189d35e1ce2" formatted="false">Unable to manage hidden phone numbers.</string>
+    <string name="tx_e91a4ea6d899" formatted="false">Unable to read the call log on this device.</string>
+    <string name="tx_e0944181f2fd" formatted="false">Unable to save image</string>
+    <string name="tx_712da63171e0" formatted="false">Unblock</string>
+    <string name="tx_1aec444ddd5e" formatted="false">Unblock all</string>
+    <string name="tx_4ac709aa58bc" formatted="false">Unlock</string>
+    <string name="tx_b87d6be9c77f" formatted="false">Unlock VutaCallGuard</string>
+    <string name="tx_09b3f52f3725" formatted="false">Usage &amp; call statistics</string>
+    <string name="tx_614580b0901c" formatted="false">Usage time alert</string>
+    <string name="tx_8675f9212134" formatted="false">User profile</string>
+    <string name="tx_e81603e7c396" formatted="false">VUTACALLGUARD FAMILY</string>
+    <string name="tx_f25499e9df5c" formatted="false">Vietnamese</string>
+    <string name="tx_08baff4d23cb" formatted="false">View backup status</string>
+    <string name="tx_c0212e786d14" formatted="false">VutaCallGuard 5.3.0 • Privacy first</string>
+    <string name="tx_7696a1f11547" formatted="false">VutaCallGuard Security Center</string>
+    <string name="tx_44e3cbbd3eec" formatted="false">VutaCallGuard administrator lock</string>
+    <string name="tx_e7385764b782" formatted="false">Fingerprint / Biometrics</string>
+    <string name="tx_dd2e9e844de7" formatted="false">Website: truonganhvu.com</string>
+    <string name="tx_4476e5baf51b" formatted="false">View backup status</string>
+    <string name="tx_6f909a479c95" formatted="false">Export report</string>
+    <string name="tx_d24b006a8867" formatted="false">Export logs to CSV</string>
+    <string name="tx_ad988d2b7895" formatted="false">Authenticate</string>
+    <string name="tx_f7533b4980ca" formatted="false">Authenticate with your PIN or biometrics to change this setting.</string>
+    <string name="tx_82efedf73473" formatted="false">Administrator authentication</string>
+    <string name="tx_57435a5c8444" formatted="false">Delete</string>
+    <string name="tx_429ef4fc65da" formatted="false">Clear history</string>
+    <string name="tx_9379c26a50b1" formatted="false">Remove avatar</string>
+    <string name="tx_b8b774397ac4" formatted="false">Blocked call handling</string>
+    <string name="tx_4f707342af8d" formatted="false">Phone: 0918 369 468</string>
+    <string name="tx_bc7e4baa8dd0" formatted="false">Đánh giá rủi ro cuộc gọi bằng quy tắc cục bộ</string>
+    <string name="tx_5c2014bb5294" formatted="false">PIN and biometrics enabled</string>
+    <string name="tx_c854444ed14d" formatted="false">Switched to PIN only</string>
+    <string name="tx_2cc59d65d822" formatted="false">Blocked</string>
+    <string name="tx_0603cb6590f4" formatted="false">Blocked all ${contacts.size} numbers.</string>
+    <string name="tx_3096457a3ef7" formatted="false">Granted</string>
+    <string name="tx_a92729616cd1" formatted="false">All granted</string>
+    <string name="tx_d59840fabe0b" formatted="false">Avatar updated</string>
+    <string name="tx_caf64a90c74c" formatted="false">Folder connected</string>
+    <string name="tx_f8567e0b9c39" formatted="false">Folder connected and encryption password securely saved on this device</string>
+    <string name="tx_6379aeba9022" formatted="false">Saved</string>
+    <string name="tx_d35851656fe0" formatted="false">Administrator PIN saved</string>
+    <string name="tx_c8cc939b3a48" formatted="false">Caller Intelligence policy saved</string>
+    <string name="tx_3d6d24516f1a" formatted="false">Call handling mode saved</string>
+    <string name="tx_155d79da4e8f" formatted="false">Family settings saved</string>
+    <string name="tx_adadb1512dde" formatted="false">Profile saved</string>
+    <string name="tx_120adfbde739" formatted="false">Daily limit of ${h} hours saved</string>
+    <string name="tx_4d34686e5a08" formatted="false">Administrator PIN disabled</string>
+    <string name="tx_5d54c2a1a341" formatted="false">Close</string>
+    <string name="tx_b82e598337ad" formatted="false">Set a password for the backup</string>
+    <string name="tx_e10db79697aa" formatted="false">Set an encryption password for automatic backups (at least 8 characters)</string>
+    <string name="tx_9be0a7abc0a3" formatted="false">Later</string>
+    <string name="tx_cea0357e637b" formatted="false">Address: NKS - 106/7 Dang Thi Thanh, Hoc Mon, Ho Chi Minh City, Vietnam</string>
+    <string name="tx_3a48c76bfe5b" formatted="false">PROFILE PHOTO</string>
+    <string name="tx_ddd9a2c37c00" formatted="false">The app checks periodically when Usage Access is granted. Alerts do not lock or limit other apps.</string>
+    <string name="tx_30382f1206c5" formatted="false">＋ Add prefix</string>
+    <string name="tx_a7295fe1397d" formatted="false">VutaCallGuard</string>
+    <string name="tx_620c8ca2a963" formatted="false">VutaCallGuard Family</string>
+    <string name="tx_f3c5754db531" formatted="false">VutaCallGuard • Security Dashboard</string>
+    <string name="tx_7f70cb86e2b6" formatted="false">Backup started</string>
+    <string name="tx_9bb829684063" formatted="false">Got it</string>
+    <string name="tx_bc6507d2565b" formatted="false">Protection schedule saved</string>
+    <string name="tx_efb9f89e6cdd" formatted="false">SMS filtering rules saved</string>
+    <string name="tx_f108f69c4b60" formatted="false">Automation rules saved</string>
+    <string name="tx_aa89298570d7" formatted="false">AES-GCM encrypted backup created</string>
+    <string name="tx_c1beace6c64a" formatted="false">CSV exported</string>
+    <string name="tx_4ad46d0f898f" formatted="false">Report exported</string>
+    <string name="tx_30a41f143faa" formatted="false">SMS archive deleted</string>
+    <string name="tx_7942e2230d9b" formatted="false">History cleared successfully.</string>
+    <string name="tx_3ddf72c664f8" formatted="false">PIN reset</string>
+    <string name="tx_ebd4ed7aae78" formatted="false">Reset PIN</string>
+    <string name="tx_8c48ac5fdbc0" formatted="false">Confirm unblock all</string>
+    <string name="tx_02f18f7259c0" formatted="false">Confirm deletion of call and SMS history</string>
+    <string name="tx_55e209a25b78" formatted="false">Confirm deletion</string>
+    <string name="tx_77e5cbe73180" formatted="false">Confirm restore</string>
+    <string name="tx_50192802fc83" formatted="false">Delete saved copy</string>
+    <string name="tx_2864c7c7a7b5" formatted="false">Delete saved SMS</string>
+    <string name="tx_8e6b697123c1" formatted="false">Delete saved message?</string>
+    <string name="tx_3259771faa32" formatted="false">Example: 1900 or 024</string>
+    <string name="tx_82b826b258ad" formatted="false">Call screening role is already granted or unavailable.</string>
+    <string name="tx_8fa8512a244b" formatted="false">List updated.</string>
+    <string name="tx_923c7967da0d" formatted="false">Automatically block numbers with a risk score of 80/100 or higher</string>
+    <string name="tx_e12f75707386" formatted="false">Next ›</string>
+    <string name="tx_d6502dec1703" formatted="false">Next page ›</string>
+    <string name="tx_159c46a9711c" formatted="false">‹ Previous page</string>
+    <string name="tx_568151e57fd0" formatted="false">‹ Previous</string>
+    <string name="tx_report_period">Report • %1$s</string>
+    <string name="tx_blocked_summary">Blocked items: %1$d
+Calls: %2$d
+SMS: %3$d</string>
+    <string name="tx_history_count">Blocked history (%1$d)</string>
+    <string name="tx_confirm_title">Confirm %1$s</string>
+    <string name="tx_delete_saved_title">Delete saved copy %1$s?</string>
+    <string name="tx_prefix_added">Prefix rule %1$s added</string>
+    <string name="tx_contact_blocked">Added %1$s (%2$s) to the blocklist.</string>
+    <string name="tx_prefix_delete">Delete prefix rule %1$s?</string>
+    <string name="tx_unblock_confirm">Unblock / remove %1$s from the list?</string>
+    <string name="tx_clear_blocklist_confirm">Remove all %1$d numbers from the blocklist?</string>
+    <string name="tx_unblock_all_done">Unblocked all %1$d numbers.</string>
+    <string name="tx_block_all_done">Blocked all %1$d numbers.</string>
+    <string name="tx_block_selected_done">Blocked %1$d selected numbers.</string>
+    <string name="tx_block_all_label">Block all (%1$d)</string>
+    <string name="tx_contacts_summary">%1$d phone numbers • Selected: %2$d</string>
+    <string name="tx_contacts_visible">Showing %1$d/%2$d • Selected: %3$d</string>
+    <string name="tx_events_page">%1$d events • page %2$d/%3$d • newest first</string>
+    <string name="tx_results_page">%1$d results • page %2$d/%3$d</string>
+    <string name="tx_calls_page">%1$d calls • page %2$d/%3$d</string>
+    <string name="tx_sms_page">Page %1$d/%2$d • %3$d messages • newest first</string>
+    <string name="tx_call_count">%1$d calls • sorted newest first</string>
+    <string name="tx_call_item">%1$s • %2$s
+Duration: %3$s seconds</string>
+    <string name="tx_usage_limit_saved">Saved limit: %1$d hours/day</string>
+    <string name="tx_usage_limit_exceeded">Usage has exceeded the %1$d-hour daily limit</string>
+    <string name="tx_backup_failed">Backup failed: %1$s</string>
+    <string name="tx_invalid_data">Invalid data: %1$s</string>
+    <string name="tx_save_settings_failed">Unable to save settings: %1$s</string>
+    <string name="tx_folder_permission_failed">Unable to grant folder access: %1$s</string>
+    <string name="tx_export_failed">Unable to export file: %1$s</string>
+    <string name="tx_report_failed">Unable to create report: %1$s</string>
+    <string name="tx_backup_verify_failed">Unable to verify backup: %1$s</string>
+    <string name="tx_profile_image_failed">Unable to save image: %1$s</string>
+    <string name="tx_report_export_failed">Report export failed: %1$s</string>
+    <string name="tx_sms_backup_folder_connected">Folder connected and the encryption password was securely saved on this device</string>
+    <string name="tx_drive_backup_queued">Drive backup has been queued. Check Backup status for the result.</string>
+    <string name="tx_unblocked">Unblocked.</string>
+    <string name="tx_rule_saved">Automation rule saved</string>
+    <string name="tx_sms_rule_saved">SMS filtering rule saved</string>
+    <string name="tx_backup_started">Backup started</string>
+    <string name="tx_folder_connected">Folder connected</string>
+    <string name="tx_folder_not_connected">Not connected</string>
+    <string name="tx_backup_never_succeeded">No successful backup yet</string>
+    <string name="tx_unknown_number">Unknown</string>
+    <string name="tx_anonymous">Anonymous</string>
+    <string name="tx_new_message">New message</string>
+    <string name="tx_usage_report_heading">USAGE TIME</string>
+    <string name="tx_usage_total_label">Total:</string>
+    <string name="tx_usage_night_label">Night (22:00–06:00):</string>
+    <string name="tx_unlock_count_label">Device unlocks:</string>
+    <string name="tx_top_apps_heading">MOST USED APPS</string>
+    <string name="tx_usage_by_day_heading">DAILY USAGE TIME</string>
+    <string name="tx_launch_count">%1$d launches</string>
+    <string name="tx_generic_success">%1$s completed successfully.</string>
+    <string name="usage_report_section_usage">USAGE TIME</string>
+    <string name="usage_report_total_label">Total:</string>
+    <string name="usage_report_night_label">Night (22:00–06:00):</string>
+    <string name="usage_report_unlocks_label">Device unlocks:</string>
+    <string name="usage_report_top_apps">MOST USED APPS</string>
+    <string name="usage_report_no_data">No data yet. Use the phone after granting permission.</string>
+    <string name="usage_report_section_calls">CALL STATISTICS</string>
+    <string name="usage_report_call_counts">Incoming: %1$d • Outgoing: %2$d • Missed: %3$d • Blocked: %4$d</string>
+    <string name="usage_report_call_total">Total call time: %1$s</string>
+    <string name="usage_report_call_average">Average per connected call: %1$d seconds</string>
+    <string name="usage_report_contacts">MOST FREQUENT / LONGEST CALL CONTACTS</string>
+    <string name="usage_report_contacts_empty">No data, or Call Log permission has not been granted.</string>
+    <string name="usage_report_contact_line">%1$s (%2$s): %3$d calls • %4$s</string>
+    <string name="usage_report_daily">DAILY CHART</string>
+    <string name="usage_report_chart_heading">DAILY USAGE CHART</string>
+    <string name="usage_report_app_line">%1$d. %2$s: %3$s • %4$d launches</string>
+    <string name="usage_report_call_seconds">%1$d min %2$d sec</string>
+    <string name="tx_dd493b52f09c" formatted="false">Unblocked.</string>
+    <string name="tx_e2cfb5d7daeb" formatted="false">Android requires Usage Access for VutaCallGuard. This permission enables app-usage and device-unlock statistics. Data is read locally on this device.</string>
+    <string name="tx_c7756f7433ea" formatted="false">Your PIN or fingerprint protects VutaCallGuard and its sensitive screens. Android does not let ordinary apps directly lock other apps. Monitoring or locking other apps requires Usage Access and Accessibility permissions or device management; these permissions have significant privacy implications and are not enabled automatically in this version.</string>
+    <string name="tx_cc2e1ac69d56" formatted="false">VutaCallGuard does not simulate call recording. Modern Android versions often restrict third-party access to call audio; two-way recording depends on the Android version, region, manufacturer and system APIs.
+
+Automatic recording is not enabled in version 5.0 because a valid recording API cannot be confirmed for your device. Use the Phone app built-in recording feature if supported, and follow consent and privacy requirements.</string>
+    <string name="tx_c902ef4620f4" formatted="false">Delete only the call copies saved in VutaCallGuard?</string>
+    <string name="tx_69670b3fe317" formatted="false">Delete all SMS copies saved in VutaCallGuard?</string>
+    <string name="tx_b2d57363b345" formatted="false">Delete all call and SMS copies saved in VutaCallGuard?</string>
+    <string name="tx_b0aae14ea07d" formatted="false">VutaCallGuard stores a private copy only. Your current messaging app continues to send, receive and display SMS. VutaCallGuard does not need to be the default SMS app.</string>
+    <string name="tx_275f8bf05ea4" formatted="false">Original data in the Phone/Messages apps will not be changed. This action cannot be undone.</string>
+    <string name="tx_dcfe22f27a16" formatted="false">Read SMS to import a private copy</string>
+    <string name="tx_d1431694045a" formatted="false">Receive SMS to save new private copies</string>
+    <string name="tx_0d550c4610b6" formatted="false">Send SMS (not required for archiving)</string>
+    <string name="tx_31cdd11b06c7" formatted="false">Read call log to save private copies</string>
+    <string name="tx_91b96b75f83c" formatted="false">Receive MMS (if supported by Android/device)</string>
+    <string name="tx_72d9e761a2b1" formatted="false">Receive WAP Push (if supported by Android/device)</string>
+    <string name="tx_recovery_code_display">Store this code safely. It is shown only once:\n\n%1$s\n\nGenerating a new code will invalidate the previous one.</string>
+    <string name="tx_backup_status_message">%1$s\nAutomatic: %2$s\nLast successful: %3$s\nWi-Fi only: %4$s\nFile: %5$s\nLast status: %6$s</string>
+    <string name="tx_310313b64942" formatted="false">Success</string>
+    <string name="tx_e68991b78542" formatted="false">Error</string>
+    <string name="tx_47e4981bed72" formatted="false">Not run yet</string>
+    <string name="usage_report_pdf_call_total">Total call seconds: %1$d • Average: %2$d seconds</string>
+    <string name="usage_report_pdf_contact">%1$s %2$s: %3$d calls, %4$d seconds</string>
+    <string name="status_protection">Protection: %1$s</string>
+    <string name="status_default_sms_app">Default SMS app: %1$s</string>
+    <string name="status_call_screening">Call screening: %1$s</string>
+    <string name="status_contacts_permission">Contacts permission: %1$s</string>
+    <string name="status_blocked_counts">Blocked: %1$d • Calls: %2$d • SMS: %3$d</string>
+    <string name="status_allow_block_counts">Allowed: %1$d • Manually blocked: %2$d</string>
+    <string name="status_smart_automation">Smart Automation: %1$s</string>
+    <string name="status_security_events">Security events: %1$d</string>
+    <string name="status_call_mode_family">Call mode: %1$s • Family: %2$s</string>
+    <string name="status_filter_settings">Block outside contacts: %1$s • Anonymous numbers: %2$s</string>
+    <string name="tx_64574184e199" formatted="false">Biometrics</string>
+    <string name="tx_6a57a00a6b28" formatted="false">Authentication successful</string>
+    <string name="tx_e6f06fcfdb62" formatted="false">Authenticate to continue</string>
+    <string name="tx_0ba389d42deb" formatted="false">Selected (Google Drive or file provider)</string>
+    <string name="tx_e5f500744210" formatted="false">Not selected</string>
+    <string name="tx_b62345051177" formatted="false">Daily</string>
+    <string name="tx_e2ff23f17f07" formatted="false">Weekly</string>
+    <string name="tx_2c6b0778eb27" formatted="false">Automatic backup enabled</string>
+    <string name="tx_057624723e07" formatted="false">Automatic backup disabled</string>
+    <string name="tx_e30df5c12902" formatted="false">The offline analyzer detects OTP patterns, money-transfer requests, impersonation, APK files and URLs. Messages remain in the inbox; the app only displays warnings to avoid losing legitimate SMS. Results may be inaccurate and do not prove that a message is a scam.</string>
+    <string name="tx_5327141db338" formatted="false">No matching SMS.</string>
+    <string name="tx_265ab15762e1" formatted="false">Note: Android does not allow a non-default SMS app to prevent messages from being stored or displayed in the primary SMS app. VutaCallGuard can flag, privately store and suppress its own notifications for matching messages.</string>
+    <string name="tx_e0d9449d4bb6" formatted="false">Current analysis uses local rules, VIP/blocklists and number-format signals. It is not a trained AI model and does not verify caller identity.</string>
+    <string name="tx_af53a05e1e15" formatted="false">Rules are evaluated when a call arrives. Background tasks are not used to decide whether to block calls. VIP and emergency numbers remain prioritized.</string>
+    <string name="tx_d79db03625a2" formatted="false">Email: contact@truonganhvu.com</string>
+    <string name="family_dashboard_status">Child protection: %1$s\nApproved contacts: %2$d\nNumbers outside the list: %3$s\nConfigured usage limit: %4$d min/day\nQuiet hours: %5$s–%6$s\nParent settings: PIN %7$s</string>
+    <string name="security_dash_protection_on">🟢 PROTECTION IS ON</string>
+    <string name="security_dash_protection_off">🔴 PROTECTION IS OFF</string>
+    <string name="security_dash_calls_heading">CALLS</string>
+    <string name="security_dash_calls_saved">• Saved: %1$d</string>
+    <string name="security_dash_calls_24h">• In the last 24 hours: %1$d</string>
+    <string name="security_dash_calls_week">• In the last 7 days: %1$d</string>
+    <string name="security_dash_calls_missed">• Missed calls (saved copies): %1$d</string>
+    <string name="security_dash_calls_blocked">• Blocked events: %1$d</string>
+    <string name="security_dash_sms_heading">SMS &amp; ALERTS</string>
+    <string name="security_dash_sms_saved">• Saved SMS: %1$d</string>
+    <string name="security_dash_sms_high">• High risk (score ≥70): %1$d</string>
+    <string name="security_dash_sms_medium">• Needs attention (30–69): %1$d</string>
+    <string name="security_dash_security_events">• Security events: %1$d</string>
+    <string name="security_dash_lists_heading">LISTS</string>
+    <string name="security_dash_block_numbers">• Blocked numbers: %1$d</string>
+    <string name="security_dash_allow_numbers">• Allowed numbers: %1$d</string>
+    <string name="security_dash_prefixes">• Blocked prefixes: %1$d</string>
+    <string name="security_dash_permissions_heading">PERMISSION STATUS</string>
+    <string name="security_dash_call_log">• Call log: %1$s</string>
+    <string name="security_dash_sms_permission">• SMS: %1$s</string>
+    <string name="security_dash_contacts">• Contacts: %1$s</string>
+    <string name="security_dash_screening">• Call screening: %1$s</string>
+    <string name="security_dash_admin_pin">• Administrator PIN: %1$s</string>
+    <string name="security_dash_note">Note: figures are based on data synchronized or saved by the app and may not include the entire system history.</string>
+    <string name="tx_3d2c006baa5e" formatted="false">Allow all</string>
+    <string name="tx_cb5d108e8470" formatted="false">No successful backup yet</string>
+    <string name="tx_a39a2bfc23d2" formatted="false">Block spam numbers</string>
+    <string name="tx_eaa1bc4d3eed" formatted="false">Only allow approved numbers</string>
+    <string name="tx_0ebbc5ff8ac6" formatted="false">Warn about unknown numbers</string>
+    <string name="tx_74d5ff65701f" formatted="false">Fingerprint</string>
+    <string name="tx_ffae86de0503" formatted="false">Restricted</string>
+    <string name="tx_1fa97a537fac" formatted="false">Follow call mode</string>
+    <string name="tx_4e778ccd42ae" formatted="false">Enabled</string>
+    <string name="tx_e9ccb99f8da3" formatted="false">Not enabled</string>
+    <string name="tx_774187fc176b" formatted="false">Configured</string>
+    <string name="tx_934b05f2d84a" formatted="false">Not configured</string>
+    <string name="tx_fc11ccee30a8" formatted="false">7 days</string>
+    <string name="tx_b37f06761a0a" formatted="false">30 days</string>
+    <string name="tx_7939bf2e3a20" formatted="false">Excel (Excel-compatible CSV)</string>
+    <string name="tx_1d393b0081b6" formatted="false">PDF</string>
+    <string name="tx_e11549dbbb0e" formatted="false">Change administrator PIN</string>
+    <string name="tx_766a003aee85" formatted="false">Set up administrator PIN</string>
+    <string name="tx_d999fd5e84e9" formatted="false">Check biometrics</string>
+    <string name="tx_67431b13491c" formatted="false">Create / regenerate PIN recovery code</string>
+    <string name="tx_74f7c64bd329" formatted="false">Disable administrator PIN</string>
+    <string name="tx_909f87ab6646" formatted="false">Change authentication method</string>
+    <string name="tx_fae3dddbf9ae" formatted="false">Add allowed number</string>
+    <string name="tx_be0c43ba8243" formatted="false">View / remove list</string>
+    <string name="tx_11e2b94681af" formatted="false">Add to blocklist</string>
+    <string name="tx_9e71a6ea2764" formatted="false">Add to allowlist</string>
+    <string name="tx_209498be7345" formatted="false">Remove important marker</string>
+    <string name="tx_f438b9fa8ec7" formatted="false">Mark as important</string>
+    <string name="tx_77e556f7260a" formatted="false">PIN only</string>
+    <string name="tx_1363c7441d26" formatted="false">PIN + fingerprint / biometrics</string>
+    <string name="tx_707676202b14" formatted="false">On</string>
+    <string name="tx_53bfa8b7d5f2" formatted="false">Off</string>
+    <string name="tx_0e8dda0d94a0" formatted="false">No data yet. Use the phone after granting permission.</string>
+    <string name="tx_sms_inbox_choice">%1$s • %2$d saved copies</string>
+    <string name="tx_6d845f7a26ab" formatted="false">Search phone numbers, call logs, SMS and lists</string>
+    <string name="tx_c6bb216a23c5" formatted="false">Parent PIN, auto-lock and settings protection</string>
+    <string name="tx_7b9ece57ffb4" formatted="false">Call management</string>
+    <string name="tx_5a46f521d86b" formatted="false">Filtering modes, VIP, hidden numbers and call permissions</string>
+    <string name="tx_22b7cd3fdeaf" formatted="false">Applies to calls/SMS with no visible number</string>
+    <string name="tx_ab45731f6a44" formatted="false">Filter SMS from blocked, hidden or non-contact numbers</string>
+    <string name="tx_5d05ea38da02" formatted="false">Child contact list</string>
+    <string name="tx_c3102e10af58" formatted="false">SMS permissions</string>
+    <string name="tx_f0e5c317ff08" formatted="false">Check and grant SMS/call-log permissions for the app archive; default SMS role is not required</string>
+    <string name="tx_617dba8076b8" formatted="false">Enable Android Call Screening role</string>
+    <string name="tx_a9ba3bc7730a" formatted="false">Manage contacts and notification permissions</string>
+    <string name="tx_4f6810e40611" formatted="false">Block contacts from address book</string>
+    <string name="tx_c5c9566db6f4" formatted="false">Select one, multiple or all numbers from contacts</string>
+    <string name="tx_b90b8cc0a2b6" formatted="false">Enter a number to allow or block</string>
+    <string name="tx_c14ab39eed64" formatted="false">Full archive • paginated, newest first • PIN/biometrics</string>
+    <string name="tx_8c52973d347e" formatted="false">Inbox protected by PIN/biometrics</string>
+    <string name="tx_933ffaafb98a" formatted="false">Complete outgoing-call archive • paginated</string>
+    <string name="tx_e8607300037f" formatted="false">Combined call log</string>
+    <string name="tx_a2ec0d1cefea" formatted="false">Combined incoming, outgoing, missed and blocked calls • paginated</string>
+    <string name="tx_abef905ca7b1" formatted="false">Complete archive • paginated, newest first</string>
+    <string name="tx_d08a778ca7d4" formatted="false">Lock device screen</string>
+    <string name="tx_a251c4f3e7ec" formatted="false">Device administrator access must be enabled once</string>
+    <string name="tx_27532b745986" formatted="false">Call recording capability</string>
+    <string name="tx_b1f13b2d3f08" formatted="false">Review Android/manufacturer compatibility limitations</string>
+    <string name="tx_7173dc6ae391" formatted="false">PIN/biometrics protect VutaCallGuard; other apps require special permissions</string>
+    <string name="tx_a35248a7369d" formatted="false">Analyze blocked history by day / week / month</string>
+    <string name="tx_38e02af23be1" formatted="false">Save analytics data to a CSV file</string>
+    <string name="tx_6351281b8f41" formatted="false">Delete blocked-item history</string>
+    <string name="tx_7aab1b0fd0bf" formatted="false">Clear saved call &amp; SMS archive</string>
+    <string name="tx_1110689fbba2" formatted="false">Only deletes the in-app archive after authentication</string>
+    <string name="home_family_contacts_subtitle">%1$d numbers approved by parent</string>
+    <string name="home_blocked_numbers_subtitle">%1$d blocked numbers</string>
+    <string name="home_allowed_numbers_subtitle">%1$d priority numbers allowed</string>
+    <string name="tx_bebd56018c60">CALL</string>
+    <string name="tx_40b601a10ca5">SMS</string>
+    <string name="tx_068b1940ac03">Unknown</string>
+    <string name="tx_0e9bb817d4f6">Allowed number</string>
+    <string name="tx_073afc075121">SMS from block list</string>
+    <string name="tx_6cfec2778be9">SMS from hidden/unknown sender</string>
+    <string name="tx_a41bddccd516">SMS from a number not in contacts</string>
+    <string name="tx_f505704c0b03">No SMS filter matched</string>
+    <string name="tx_5ccf1a873b46">Emergency number – always allowed</string>
+    <string name="tx_7faccb7abfad">VIP whitelist / Family approved</string>
+    <string name="tx_ae21097bf89c">Automatic protection is off</string>
+    <string name="tx_3094851745d4">Block list</string>
+    <string name="tx_3dc0c4c9b627">Smart Automation: restrict numbers outside contacts</string>
+    <string name="tx_00801b47a53c">Unknown caller warning (not blocked)</string>
+    <string name="tx_39d9816db20a">Hidden caller / Smart Automation</string>
+    <string name="tx_53c0dc7745b0">Allow hidden callers</string>
+    <string name="tx_79b07556e476">Not in the approved list</string>
+    <string name="tx_1d44a59e1b2e">No blocking rule matched</string>
+    <string name="tx_0711a8d636e4">Risk</string>
+    <string name="history_ai_reason">Caller Intelligence: %1$s (%2$d)</string>
+    <string name="history_ai_level_low">Low</string>
+    <string name="history_ai_level_medium">Medium</string>
+    <string name="history_ai_level_high">High</string>
+    <string name="history_ai_level_critical">Critical</string>
+</resources>

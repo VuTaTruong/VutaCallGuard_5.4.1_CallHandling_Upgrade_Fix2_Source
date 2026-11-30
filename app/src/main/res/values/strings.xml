@@ -1,0 +1,761 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VutaCallGuard</string>
+    <string name="device_admin_label">VutaCallGuard – Khóa màn hình</string>
+    <string name="device_admin_description">Cho phép người dùng chủ động khóa màn hình thiết bị từ VutaCallGuard.</string>
+    <string name="notification_incoming_sms_channel">Tin nhắn đến</string>
+    <string name="notification_sms_risk_title">Cảnh báo SMS: %1$s • %2$s</string>
+    <string name="notification_sms_risk_short">Điểm rủi ro %1$d/100. Hãy kiểm tra trước khi thao tác.</string>
+    <string name="notification_sms_risk_big">Điểm rủi ro: %1$d/100\nVutaCallGuard phát hiện dấu hiệu cần kiểm tra. Hãy mở ứng dụng để xem tin nhắn. Không mở liên kết hoặc cung cấp OTP nếu chưa xác minh.</string>
+    <string name="notification_usage_channel">Cảnh báo thời gian sử dụng</string>
+    <string name="notification_usage_title">Bạn đã dùng điện thoại khá lâu</string>
+    <string name="notification_usage_text">Thời gian sử dụng hôm nay đã vượt %1$d giờ.</string>
+    <string name="audit_call_screening">Sàng lọc cuộc gọi</string>
+    <string name="audit_sms_role">Vai trò SMS</string>
+    <string name="audit_contacts">Danh bạ</string>
+    <string name="audit_notifications">Thông báo</string>
+    <string name="audit_auto_protection">Bảo vệ tự động</string>
+    <string name="audit_admin_lock">Khóa quản trị</string>
+    <string name="audit_role_granted">Đã cấp vai trò</string>
+    <string name="audit_call_role_missing">Chưa được đặt làm ứng dụng sàng lọc cuộc gọi</string>
+    <string name="audit_sms_role_missing">Chưa là ứng dụng SMS mặc định</string>
+    <string name="audit_permission_granted">Đã cấp quyền</string>
+    <string name="audit_contacts_missing">Chưa cấp quyền; tính năng danh bạ bị giới hạn</string>
+    <string name="audit_notifications_allowed">Thông báo được phép</string>
+    <string name="audit_notifications_disabled">Thông báo đang bị tắt hoặc chưa cấp quyền</string>
+    <string name="audit_enabled">Đang bật</string>
+    <string name="audit_user_disabled">Người dùng đã tắt bảo vệ</string>
+    <string name="audit_pin_enabled">PIN quản trị đang bật</string>
+    <string name="audit_pin_missing">Chưa thiết lập PIN quản trị</string>
+    <string name="caller_reason_hidden">Số gọi không hiển thị</string>
+    <string name="caller_reason_emergency">Số khẩn cấp</string>
+    <string name="caller_reason_vip">Liên hệ được ưu tiên</string>
+    <string name="caller_reason_blocked">Số nằm trong danh sách chặn</string>
+    <string name="caller_reason_prefix">Khớp quy tắc đầu số %1$s</string>
+    <string name="caller_reason_unusual">Số có định dạng bất thường</string>
+    <string name="caller_reason_no_signal">Chưa có tín hiệu rủi ro cục bộ</string>
+    <string name="sms_reason_otp">Nhắc đến OTP hoặc mã xác thực</string>
+    <string name="sms_reason_money">Yêu cầu chuyển tiền hoặc nộp phí</string>
+    <string name="sms_reason_account">Tạo áp lực xác minh hoặc khóa tài khoản</string>
+    <string name="sms_reason_reward">Nội dung thúc giục nhận thưởng hoặc hoàn tiền</string>
+    <string name="sms_reason_authority">Có dấu hiệu giả danh cơ quan chức năng</string>
+    <string name="sms_reason_apk">Yêu cầu cài đặt tệp APK</string>
+    <string name="sms_reason_url">Tin nhắn có đường dẫn cần kiểm tra</string>
+    <string name="sms_reason_url_apk">Đường dẫn có dấu hiệu trỏ tới APK</string>
+    <string name="sms_reason_no_signal">Không phát hiện mẫu lừa đảo phổ biến trong bộ quy tắc cục bộ</string>
+    <string name="usage_duration_hours_minutes">%1$d giờ %2$d phút</string>
+    <string name="usage_duration_minutes">%1$d phút</string>
+    <string name="usage_report_title">Báo cáo thống kê</string>
+    <string name="usage_from">Từ</string>
+    <string name="usage_to">Đến</string>
+    <string name="usage_total">Tổng thời gian dùng</string>
+    <string name="usage_night">Thời gian ban đêm</string>
+    <string name="usage_unlocks">Số lần mở khóa</string>
+    <string name="usage_incoming">Cuộc gọi đến</string>
+    <string name="usage_outgoing">Cuộc gọi đi</string>
+    <string name="usage_missed">Cuộc gọi nhỡ</string>
+    <string name="usage_blocked">Cuộc gọi bị chặn</string>
+    <string name="usage_call_total_seconds">Tổng thời gian gọi (giây)</string>
+    <string name="usage_call_average_seconds">Thời lượng TB (giây)</string>
+    <string name="usage_apps">Ứng dụng</string>
+    <string name="usage_time">Thời gian</string>
+    <string name="usage_launches">Số lần mở</string>
+    <string name="usage_day">Ngày</string>
+    <string name="usage_daily_time">Thời gian sử dụng</string>
+    <string name="usage_phone">Số điện thoại</string>
+    <string name="usage_name">Tên</string>
+    <string name="usage_call_count">Số cuộc</string>
+    <string name="usage_duration_seconds">Thời lượng (giây)</string>
+    <string name="tx_b0f791f3cef4" formatted="false">Mã khôi phục 10 chữ số</string>
+    <string name="tx_1be1ac6935f3" formatted="false">30 ngày gần nhất</string>
+    <string name="tx_d33aad0952e0" formatted="false">50 cuộc gọi gần nhất</string>
+    <string name="tx_442aa399e902" formatted="false">7 ngày gần nhất</string>
+    <string name="tx_bb5b6f98b66f" formatted="false">Phân tích thông minh cuộc gọi</string>
+    <string name="tx_c81eb67b1b8c" formatted="false">Thêm đầu số chặn</string>
+    <string name="tx_b206f6d8c0f1" formatted="false">Đã tắt PIN quản trị</string>
+    <string name="tx_4b0cdb92ff64" formatted="false">Cần thiết lập PIN quản trị</string>
+    <string name="tx_93d7bfc0b55a" formatted="false">Đã lưu PIN quản trị</string>
+    <string name="tx_0708528b4d6c" formatted="false">Xác thực quản trị</string>
+    <string name="tx_44a57b22e03d" formatted="false">Cảnh báo</string>
+    <string name="tx_7803059dabfc" formatted="false">Đã cấp đủ</string>
+    <string name="tx_a76627a97b23" formatted="false">Android yêu cầu bạn bật quyền Truy cập dữ liệu sử dụng cho VutaCallGuard. Quyền này giúp thống kê thời gian dùng ứng dụng và số lần mở khóa.</string>
+    <string name="tx_de4a48cec711" formatted="false">Chống can thiệp trái phép</string>
+    <string name="tx_b0d015fdadc3" formatted="false">Khóa ứng dụng</string>
+    <string name="tx_2513e94e1c58" formatted="false">Bảo mật ứng dụng</string>
+    <string name="tx_d43fb8a961ff" formatted="false">Cài đặt ứng dụng</string>
+    <string name="tx_5c67505d209f" formatted="false">Giao diện</string>
+    <string name="tx_0fc2b390a6bc" formatted="false">Bạn có chắc chắn muốn xóa toàn bộ lịch sử đã chặn? Thao tác này không thể hoàn tác.</string>
+    <string name="tx_2212860e3e2d" formatted="false">Xác thực</string>
+    <string name="tx_fc6a54d85366" formatted="false">Phương thức xác thực</string>
+    <string name="tx_3dadeedf4c21" formatted="false">Sao lưu tự động</string>
+    <string name="tx_9d4289bd5d9a" formatted="false">Cài đặt sao lưu tự động</string>
+    <string name="tx_5abf212f48b9" formatted="false">Đã cập nhật ảnh đại diện</string>
+    <string name="tx_02a2840b598b" formatted="false">Sao lưu ngay</string>
+    <string name="tx_ccfca9714f9b" formatted="false">Chỉ sao lưu khi có Wi-Fi</string>
+    <string name="tx_6e51b5161121" formatted="false">Sao lưu lên Drive ngay</string>
+    <string name="tx_24ce40d51869" formatted="false">Sao lưu thủ công vào tệp</string>
+    <string name="tx_0076967a94f3" formatted="false">Sao lưu &amp; khôi phục</string>
+    <string name="tx_cea8a0d690fc" formatted="false">Trạng thái sao lưu</string>
+    <string name="tx_1c24ea140883" formatted="false">Sinh trắc học</string>
+    <string name="tx_29572abace53" formatted="false">Thiết bị chưa hỗ trợ hoặc chưa thiết lập sinh trắc học</string>
+    <string name="tx_7fbed8235f28" formatted="false">Chặn liên hệ trong danh bạ</string>
+    <string name="tx_d7e7a0fbf624" formatted="false">Chặn đã chọn</string>
+    <string name="tx_fb0abe30db29" formatted="false">Xử lý cuộc gọi bị chặn</string>
+    <string name="tx_35ec7176540c" formatted="false">Bạn chưa chọn liên hệ nào.</string>
+    <string name="tx_de848981105b" formatted="false">Bạn có chắc chắn muốn xóa toàn bộ lịch sử đã chặn? Thao tác này không thể hoàn tác.</string>
+    <string name="tx_e56d6b3205a3" formatted="false">Bạn phải tạo PIN quản trị trước khi thay đổi thiết lập bảo vệ.</string>
+    <string name="tx_691cdba31216" formatted="false">BẢO VỆ CUỘC GỌI &amp; TIN NHẮN</string>
+    <string name="tx_4d1b27aaa58f" formatted="false">Bảo mật ứng dụng</string>
+    <string name="tx_91e15ef598b2" formatted="false">Bảo vệ tự động</string>
+    <string name="tx_50549052969f" formatted="false">Bật Smart Automation</string>
+    <string name="tx_d1f7d280c2a4" formatted="false">Bật VutaCallGuard Family</string>
+    <string name="tx_450f649714b2" formatted="false">Bật cảnh báo sử dụng quá lâu</string>
+    <string name="tx_eaaeb91f3b6d" formatted="false">Bật lịch bảo vệ</string>
+    <string name="tx_31d6bf799609" formatted="false">Bật sao lưu tự động</string>
+    <string name="tx_dd459b4d8085" formatted="false">Bắt đầu: %02d:%02d</string>
+    <string name="tx_6f045563ce92" formatted="false">Bị chặn</string>
+    <string name="tx_2dac5991a051" formatted="false">Bị từ chối</string>
+    <string name="tx_69a47c77d444" formatted="false">Bỏ chặn</string>
+    <string name="tx_931b65217716" formatted="false">Bỏ chặn toàn bộ</string>
+    <string name="tx_891e7cab60e2" formatted="false">Bộ lọc SMS</string>
+    <string name="tx_9ef8c59811f6" formatted="false">BẢO VỆ CUỘC GỌI &amp; TIN NHẮN</string>
+    <string name="tx_12443639d4fc" formatted="false">QUẢN LÝ CUỘC GỌI / Smart Call Control</string>
+    <string name="tx_6374a9176f5f" formatted="false">Chưa được cấp quyền đọc nhật ký cuộc gọi.</string>
+    <string name="tx_4da6b81d3387" formatted="false">Nhật ký cuộc gọi</string>
+    <string name="tx_66a2ff1c2227" formatted="false">Ghi âm cuộc gọi – tương thích Android</string>
+    <string name="tx_19766ed6ccb2" formatted="false">Hủy</string>
+    <string name="tx_f1a437f57c95" formatted="false">Cho phép</string>
+    <string name="tx_a9cae31e5379" formatted="false">Chọn thư mục Drive</string>
+    <string name="tx_b939e4273fb5" formatted="false">Cần chọn thư mục và đặt mật khẩu sao lưu trước</string>
+    <string name="tx_2757ccf4f65e" formatted="false">Chọn giao diện</string>
+    <string name="tx_bba5b40bdd28" formatted="false">Chọn ngôn ngữ</string>
+    <string name="tx_d34f4e9d0ed1" formatted="false">Chọn loại danh sách</string>
+    <string name="tx_002c1f583f54" formatted="false">Chu kỳ</string>
+    <string name="tx_3f9d6a2aeaf4" formatted="false">Chưa có dữ liệu cuộc gọi. Hãy kiểm tra quyền Nhật ký cuộc gọi.</string>
+    <string name="tx_1557668328da" formatted="false">Chưa có mục nào bị chặn.</string>
+    <string name="tx_7d87128c6307" formatted="false">Chưa có tin nhắn.</string>
+    <string name="tx_203c0fe0ba07" formatted="false">Chưa cấp</string>
+    <string name="tx_f3743a06ac9e" formatted="false">Chưa kết nối</string>
+    <string name="tx_449993c1e686" formatted="false">Chưa được cấp quyền đọc nhật ký cuộc gọi.</string>
+    <string name="tx_16852c2ecdc3" formatted="false">Chặn liên hệ trong danh bạ</string>
+    <string name="tx_542ae3ebf91f" formatted="false">Chặn riêng</string>
+    <string name="tx_67715022fa77" formatted="false">Chặn số ngoài danh bạ</string>
+    <string name="tx_9124799a1517" formatted="false">Chặn số ẩn danh</string>
+    <string name="tx_a0de37610a24" formatted="false">Chặn theo tiền tố số điện thoại</string>
+    <string name="tx_5b6e80a090c6" formatted="false">Chặn toàn bộ (${contacts.size})</string>
+    <string name="tx_5edb41d609a4" formatted="false">Chặn đã chọn</string>
+    <string name="tx_6b484b37bd3f" formatted="false">Chỉ chặn khi bật tùy chọn này</string>
+    <string name="tx_c2630d91a40f" formatted="false">Chỉ im lặng chuông</string>
+    <string name="tx_bebb71431cb3" formatted="false">Chỉ nhận cuộc gọi từ liên hệ được phụ huynh duyệt</string>
+    <string name="tx_59ba3006a975" formatted="false">Chỉ sao lưu khi có Wi-Fi</string>
+    <string name="tx_495dd65c6cfb" formatted="false">Chỉ xem tin quan trọng</string>
+    <string name="tx_8af17bba8106" formatted="false">Chỉ xóa bản sao trong VutaCallGuard, SMS gốc không thay đổi.</string>
+    <string name="tx_06a40caae08b" formatted="false">Chỉ xóa bản sao trong VutaCallGuard, SMS gốc trong ứng dụng Tin nhắn không bị ảnh hưởng.</string>
+    <string name="tx_9aa5344fff74" formatted="false">Chọn / đổi ảnh đại diện</string>
+    <string name="tx_bddd68b26697" formatted="false">Chọn chế độ áp dụng cho cuộc gọi đến. VIP và số khẩn cấp được ưu tiên.</string>
+    <string name="tx_cf45fc866c88" formatted="false">Chọn dữ liệu cần xóa</string>
+    <string name="tx_1be77383f85c" formatted="false">Chọn giao diện</string>
+    <string name="tx_a7055cb916f0" formatted="false">Chọn loại danh sách</string>
+    <string name="tx_65231294efbd" formatted="false">Chọn ngôn ngữ</string>
+    <string name="tx_906d0d3ea1c6" formatted="false">Chọn số từ danh bạ</string>
+    <string name="tx_956abcbc004e" formatted="false">Chọn thư mục Drive</string>
+    <string name="tx_57490d46284e" formatted="false">Chủ sở hữu: Truong Anh Vu</string>
+    <string name="tx_db908118a579" formatted="false">Chủ sở hữu: Trương Anh Vũ</string>
+    <string name="tx_7d9eb7acb13e" formatted="false">Đóng</string>
+    <string name="tx_368bcd862754" formatted="false">Kết nối thư mục Google Drive</string>
+    <string name="tx_8d13eaa2a846" formatted="false">Không có quyền truy cập danh bạ.</string>
+    <string name="tx_31fbef162594" formatted="false">Tiếp tục</string>
+    <string name="tx_a5b73f250e3c" formatted="false">Cuộc gọi</string>
+    <string name="tx_c70d3ea48968" formatted="false">Cuộc gọi khác</string>
+    <string name="tx_b095fcb08e60" formatted="false">Cuộc gọi nhỡ</string>
+    <string name="tx_97565cfaad3f" formatted="false">Cuộc gọi đi</string>
+    <string name="tx_c663eecbbaaf" formatted="false">Cuộc gọi đi: Android không cho ứng dụng thông thường chặn tùy ý cuộc gọi đi. Ở phiên bản này chỉ hiển thị hướng dẫn, không giả lập khả năng chặn.</string>
+    <string name="tx_589191d7c678" formatted="false">Cuộc gọi đến</string>
+    <string name="tx_70dac96e3961" formatted="false">CÀI ĐẶT &amp; BẢO MẬT</string>
+    <string name="tx_7c0568dac28d" formatted="false">Cài đặt sao lưu tự động</string>
+    <string name="tx_00643ca918c8" formatted="false">Cài đặt ứng dụng</string>
+    <string name="tx_e121f9888c4c" formatted="false">Cách xử lý cuộc gọi bị chặn</string>
+    <string name="tx_a7acbcf4907d" formatted="false">Cảnh báo</string>
+    <string name="tx_62bfa29377fa" formatted="false">Cảnh báo thời gian</string>
+    <string name="tx_260c97676eec" formatted="false">Cảnh báo thời gian sử dụng</string>
+    <string name="tx_54de95e6c798" formatted="false">Cấp quyền Nhật ký cuộc gọi rồi mở lại Thống kê sử dụng.</string>
+    <string name="tx_df2121425a0a" formatted="false">Cấp quyền còn thiếu</string>
+    <string name="tx_fb85dec7c75b" formatted="false">Cấp quyền thống kê sử dụng</string>
+    <string name="tx_751596558684" formatted="false">Cần chọn thư mục và đặt mật khẩu sao lưu trước</string>
+    <string name="tx_e90ee46f3327" formatted="false">Cần thiết lập PIN quản trị</string>
+    <string name="tx_08cbdb504b96" formatted="false">Cần thiết lập bảo mật</string>
+    <string name="tx_ce0d1019211b" formatted="false">Giới hạn giờ mỗi ngày (ví dụ 5)</string>
+    <string name="tx_9869a2a90a2b" formatted="false">Danh sách cho phép</string>
+    <string name="tx_b7be68e4d3d3" formatted="false">Danh sách chặn</string>
+    <string name="tx_c0d55670f085" formatted="false">Danh sách đang trống.</string>
+    <string name="tx_60acc53f13a5" formatted="false">Tối</string>
+    <string name="tx_3f4b32a4ddd5" formatted="false">Quyền quản trị thiết bị chưa được bật.</string>
+    <string name="tx_c43c77ee141d" formatted="false">Bật VutaCallGuard Family</string>
+    <string name="tx_8fac6ecea937" formatted="false">Bật sao lưu tự động</string>
+    <string name="tx_f71de72b790f" formatted="false">Bật cảnh báo sử dụng quá lâu</string>
+    <string name="tx_afd1e108bea5" formatted="false">Bật lịch bảo vệ</string>
+    <string name="tx_ba118bf7fc9c" formatted="false">English</string>
+    <string name="tx_f246c76813b8" formatted="false">Nhập PIN</string>
+    <string name="tx_963d95e24677" formatted="false">Nhập số điện thoại, tên hoặc nội dung SMS</string>
+    <string name="tx_4003d64a05c4" formatted="false">Nhập PIN để tiếp tục</string>
+    <string name="tx_556d19d720a5" formatted="false">Xuất báo cáo</string>
+    <string name="tx_09d6761cc79b" formatted="false">Family Dashboard</string>
+    <string name="tx_6d0870f98e8f" formatted="false">Family Dashboard</string>
+    <string name="tx_4d4b04bd2e77" formatted="false">Lọc SMS từ số trong danh sách chặn</string>
+    <string name="tx_cafa4f2cddca" formatted="false">Lọc SMS không có số hiển thị</string>
+    <string name="tx_de992858f1ed" formatted="false">Lọc SMS từ số ngoài danh bạ</string>
+    <string name="tx_0371d2c5855c" formatted="false">Vân tay / Sinh trắc học</string>
+    <string name="tx_6f4f30c39921" formatted="false">Ghi âm cuộc gọi – tương thích Android</string>
+    <string name="tx_0813b59ef278" formatted="false">Giao diện</string>
+    <string name="tx_70c0ee9d16bf" formatted="false">Giao diện / Theme</string>
+    <string name="tx_f511888c4249" formatted="false">Giới hạn giờ mỗi ngày (ví dụ 5)</string>
+    <string name="tx_4e5bda35e79b" formatted="false">Giới hạn phút/ngày (0 = không đặt)</string>
+    <string name="tx_d064360df708" formatted="false">Giới hạn thời gian và khung giờ nghỉ là cấu hình/nhắc nhở. Muốn cưỡng chế thời gian dùng ứng dụng khác cần quyền Usage Access cùng cơ chế Accessibility hoặc quản trị thiết bị; bản này không tự khóa ứng dụng khác.</string>
+    <string name="tx_19fdf87d1f8f" formatted="false">Giờ bắt đầu nghỉ: %02d:%02d</string>
+    <string name="tx_e120ce809121" formatted="false">Giờ kết thúc nghỉ: %02d:%02d</string>
+    <string name="tx_3cee220ed09a" formatted="false">Cấp quyền thống kê sử dụng</string>
+    <string name="tx_21d96d224ade" formatted="false">Cấp quyền còn thiếu</string>
+    <string name="tx_0d43aaade134" formatted="false">Hãy kết nối thư mục Google Drive trước</string>
+    <string name="tx_e6edc1f9d6cc" formatted="false">Hãy thêm số phụ huynh/người khẩn cấp trước</string>
+    <string name="tx_7c837100a0fc" formatted="false">Hãy tạo PIN trước khi sử dụng nhật ký riêng tư hoặc thay đổi cài đặt.</string>
+    <string name="tx_01682a0d1afd" formatted="false">Hãy đặt Vuta CallGuard làm ứng dụng SMS mặc định trước.</string>
+    <string name="tx_e6747a82b6dd" formatted="false">Hôm nay</string>
+    <string name="tx_c6cecdedd703" formatted="false">Hạn chế số lạ trong khung giờ</string>
+    <string name="tx_5a7a482c50ab" formatted="false">Hồ sơ người dùng</string>
+    <string name="tx_0a89bb503100" formatted="false">Hộp thư SMS</string>
+    <string name="tx_c0281a2798a9" formatted="false">Hộp thư SMS (bản sao riêng)</string>
+    <string name="tx_74fcd3522be7" formatted="false">Hủy</string>
+    <string name="tx_6f45b0005e3b" formatted="false">Chu kỳ</string>
+    <string name="tx_4bc5afd8f954" formatted="false">Mã khôi phục hoặc PIN mới không hợp lệ</string>
+    <string name="tx_7c2d63bcd88e" formatted="false">Khóa màn hình</string>
+    <string name="tx_56a4e9f081b4" formatted="false">Khóa màn hình ngay?</string>
+    <string name="tx_60b94fbac861" formatted="false">Khóa quản trị VutaCallGuard</string>
+    <string name="tx_8f042ef61a16" formatted="false">Khóa ứng dụng</string>
+    <string name="tx_c652d9c04f95" formatted="false">Khôi phục</string>
+    <string name="tx_3104f469b5f4" formatted="false">Khôi phục PIN</string>
+    <string name="tx_9e344daf8bd2" formatted="false">Khôi phục quyền quản trị</string>
+    <string name="tx_a9fafcfb249b" formatted="false">Khôi phục thành công</string>
+    <string name="tx_2483e4e990e6" formatted="false">Khôi phục từ tệp</string>
+    <string name="tx_e23f0230f67a" formatted="false">Không có cuộc gọi đến.</string>
+    <string name="tx_234a6f908374" formatted="false">Không có dữ liệu cuộc gọi.</string>
+    <string name="tx_3edf798d7159" formatted="false">Không có quyền truy cập danh bạ.</string>
+    <string name="tx_00d900e3c405" formatted="false">Không có trong danh bạ</string>
+    <string name="tx_bfac0574180c" formatted="false">Không cấp quyền thư mục</string>
+    <string name="tx_b6a03ca98260" formatted="false">Không lưu được thiết lập</string>
+    <string name="tx_86c2960b1269" formatted="false">Không mở được tệp đích</string>
+    <string name="tx_50b2d57f7232" formatted="false">Không thể lưu ảnh</string>
+    <string name="tx_14abc71abc3f" formatted="false">Không thể quản lý số điện thoại ẩn.</string>
+    <string name="tx_cfd60a0d2486" formatted="false">Không thể tạo báo cáo</string>
+    <string name="tx_6e59cc920fc8" formatted="false">Không thể đọc nhật ký cuộc gọi trên thiết bị này.</string>
+    <string name="tx_f0db8c697d66" formatted="false">Không tìm thấy số điện thoại trong danh bạ.</string>
+    <string name="tx_e4bc096fc15b" formatted="false">Không đọc được tệp</string>
+    <string name="tx_7061e3df069c" formatted="false">Kiểm tra quyền và trạng thái bảo vệ</string>
+    <string name="tx_d1cbb836f609" formatted="false">Kết nối thư mục Google Drive</string>
+    <string name="tx_f640557b6f38" formatted="false">Kết quả tìm kiếm</string>
+    <string name="tx_006e7c2505e2" formatted="false">Kết thúc: %02d:%02d</string>
+    <string name="tx_a4fe65264ef7" formatted="false">Ngôn ngữ</string>
+    <string name="tx_73b6e48a1b55" formatted="false">Để sau</string>
+    <string name="tx_dbcd5e7bb7a0" formatted="false">Sáng</string>
+    <string name="tx_12062bdd5e3e" formatted="false">Liên hệ trẻ em được duyệt</string>
+    <string name="tx_8e7747405550" formatted="false">Liên hệ được duyệt, giờ nghỉ, giới hạn và SOS</string>
+    <string name="tx_24e14c31d9f5" formatted="false">Liên hệ được phụ huynh duyệt</string>
+    <string name="tx_f59d9abe42b6" formatted="false">Khóa màn hình</string>
+    <string name="tx_a4eca863a2d6" formatted="false">Khóa màn hình ngay?</string>
+    <string name="tx_414a30625345" formatted="false">Phân tích nhật ký</string>
+    <string name="tx_e91f26c04ae9" formatted="false">Lưu</string>
+    <string name="tx_dbfa1230e9c4" formatted="false">Lưu mã này ở nơi an toàn. Mã chỉ hiển thị một lần:\n\n$code\n\nTạo mã mới sẽ vô hiệu mã cũ.</string>
+    <string name="tx_48ee3bfe58c4" formatted="false">Lưu thay đổi</string>
+    <string name="tx_496b1e902b96" formatted="false">Lịch bảo vệ &amp; ban đêm</string>
+    <string name="tx_0bc05efdb924" formatted="false">Lịch bảo vệ / hồ sơ ban đêm</string>
+    <string name="tx_d75f3f20eec0" formatted="false">Lịch sử đã chặn</string>
+    <string name="tx_45408219768f" formatted="false">Lọc SMS không có số hiển thị</string>
+    <string name="tx_8fab907a4dfd" formatted="false">Lọc SMS từ số ngoài danh bạ</string>
+    <string name="tx_13d524a9109b" formatted="false">Lọc SMS từ số trong danh sách chặn</string>
+    <string name="tx_cefd01161c7a" formatted="false">Lọc số không có trong danh bạ</string>
+    <string name="tx_5a23444828db" formatted="false">Quản lý</string>
+    <string name="tx_24744ebbb979" formatted="false">Quản lý SMS</string>
+    <string name="tx_30ab278f048e" formatted="false">Mã khôi phục 10 chữ số</string>
+    <string name="tx_8b16ad1f9158" formatted="false">Mã khôi phục PIN</string>
+    <string name="tx_3e842410da13" formatted="false">Mã khôi phục chỉ dùng một lần.</string>
+    <string name="tx_ad08fa528df7" formatted="false">Mã khôi phục hoặc PIN mới không hợp lệ</string>
+    <string name="tx_0962b45f443b" formatted="false">Mật khẩu sao lưu (ít nhất 8 ký tự)</string>
+    <string name="tx_60ab929f53f3" formatted="false">Mở cài đặt</string>
+    <string name="tx_ea70dec418f9" formatted="false">Mở cài đặt bảo mật</string>
+    <string name="tx_0bc05670cb42" formatted="false">Mở cài đặt quyền</string>
+    <string name="tx_73102cd8e69d" formatted="false">Mở khóa</string>
+    <string name="tx_b22fca66a754" formatted="false">Mở khóa VutaCallGuard</string>
+    <string name="tx_a069f9519acd" formatted="false">NHẬT KÝ &amp; TIN NHẮN</string>
+    <string name="tx_4922789ec3d2" formatted="false">Tên hoặc ghi chú</string>
+    <string name="tx_02a05637764a" formatted="false">PIN mới (4–6 chữ số)</string>
+    <string name="tx_f1231b2c9aa2" formatted="false">Ngôn ngữ</string>
+    <string name="tx_7d58aa710222" formatted="false">Ngôn ngữ / Language</string>
+    <string name="tx_b4c17b84570a" formatted="false">Nhập PIN</string>
+    <string name="tx_cb829008405a" formatted="false">Nhập PIN hoặc xác thực sinh trắc học để tiếp tục</string>
+    <string name="tx_e05b1624947e" formatted="false">Nhập PIN để tiếp tục</string>
+    <string name="tx_91ffb5b24e8f" formatted="false">Nhập lại PIN</string>
+    <string name="tx_a913d02f1a34" formatted="false">Nhập mật khẩu bản sao lưu</string>
+    <string name="tx_00de0369eebb" formatted="false">Nhập số điện thoại, tên hoặc nội dung SMS</string>
+    <string name="tx_7b7e5f3f598d" formatted="false">Nhật ký cuộc gọi</string>
+    <string name="tx_4918b1f3719a" formatted="false">Chưa có dữ liệu cuộc gọi. Hãy kiểm tra quyền Nhật ký cuộc gọi.</string>
+    <string name="tx_4f8ba02e4cca" formatted="false">Bạn chưa chọn liên hệ nào.</string>
+    <string name="tx_8e3f31496caf" formatted="false">Không tìm thấy số điện thoại trong danh bạ.</string>
+    <string name="tx_768901e5bf13" formatted="false">Chỉ nhận cuộc gọi từ liên hệ được phụ huynh duyệt</string>
+    <string name="tx_4d77d67473dc" formatted="false">Chỉ xóa bản sao trong VutaCallGuard, SMS gốc không thay đổi.</string>
+    <string name="tx_0973871e8676" formatted="false">Chỉ xóa bản sao trong VutaCallGuard, SMS gốc trong ứng dụng Tin nhắn không bị ảnh hưởng.</string>
+    <string name="tx_235e8c400f02" formatted="false">Mở cài đặt quyền</string>
+    <string name="tx_7f16333e7e9e" formatted="false">Mở cài đặt bảo mật</string>
+    <string name="tx_ca381c1e76e6" formatted="false">Mở cài đặt</string>
+    <string name="tx_f7c287bc9747" formatted="false">PIN &amp; sinh trắc học</string>
+    <string name="tx_b77575c1be0a" formatted="false">Đã bật PIN và sinh trắc học</string>
+    <string name="tx_6f98df085d4d" formatted="false">PIN mới (4–6 chữ số)</string>
+    <string name="tx_df96063fb0b0" formatted="false">PIN phụ huynh</string>
+    <string name="tx_9930e14eaa07" formatted="false">PIN quản trị</string>
+    <string name="tx_f73ee49e34df" formatted="false">Mã khôi phục PIN</string>
+    <string name="tx_addd9d0383d5" formatted="false">PIN phụ huynh</string>
+    <string name="tx_19ce71cc9421" formatted="false">Phiên bản 5.3.0 • Google Backup</string>
+    <string name="tx_45163eb9fe60" formatted="false">Phiên bản 5.3.0 • Smart Protection</string>
+    <string name="tx_306f1bb20677" formatted="false">Số điện thoại</string>
+    <string name="tx_431642fecb1c" formatted="false">Phân tích cuộc gọi</string>
+    <string name="tx_12f37af09baa" formatted="false">Phân tích dấu hiệu lừa đảo và liên kết trong SMS</string>
+    <string name="tx_ab231409c4e5" formatted="false">Phân tích nhật ký</string>
+    <string name="tx_9feb2b9a837a" formatted="false">Phương thức xác thực</string>
+    <string name="tx_4f72599b44b8" formatted="false">Ưu tiên quyền riêng tư • Bảo vệ thông minh</string>
+    <string name="tx_c8cbb3d2cc03" formatted="false">Lịch bảo vệ / hồ sơ ban đêm</string>
+    <string name="tx_9e0bd69f0b94" formatted="false">QUẢN LÝ CUỘC GỌI / Smart Call Control</string>
+    <string name="tx_068f010327b7" formatted="false">QUẢN LÝ DANH SÁCH</string>
+    <string name="tx_147dfa4e5b14" formatted="false">Quy tắc được đánh giá trực tiếp khi cuộc gọi đến. VIP và số khẩn cấp vẫn được ưu tiên.</string>
+    <string name="tx_15a17ad96051" formatted="false">Quy tắc đầu số</string>
+    <string name="tx_7a2f014fd79a" formatted="false">Quyền SMS &amp; nhật ký</string>
+    <string name="tx_1a354532df65" formatted="false">Quyền quản trị thiết bị chưa được bật.</string>
+    <string name="tx_37c284991268" formatted="false">Quyền ứng dụng</string>
+    <string name="tx_93d18433f05a" formatted="false">Quản lý</string>
+    <string name="tx_5a39ed6dcb43" formatted="false">Quản lý SMS</string>
+    <string name="tx_d3c20f0eba9b" formatted="false">Quản lý gia đình</string>
+    <string name="tx_f5a9287c2210" formatted="false">Nhập lại PIN</string>
+    <string name="tx_cce7739764b8" formatted="false">Khôi phục PIN</string>
+    <string name="tx_bda81059fc29" formatted="false">Từ chối cuộc gọi</string>
+    <string name="tx_a76e13b98392" formatted="false">Khôi phục</string>
+    <string name="tx_8b44edd664fa" formatted="false">Khôi phục quyền quản trị</string>
+    <string name="tx_d054b6105189" formatted="false">Khôi phục thành công</string>
+    <string name="tx_56224400856f" formatted="false">Khôi phục từ tệp</string>
+    <string name="tx_ccec2c743e16" formatted="false">ĐIỀU KHIỂN CUỘC GỌI THÔNG MINH</string>
+    <string name="tx_eb25dd679456" formatted="false">TƯỜNG LỬA CUỘC GỌI THÔNG MINH</string>
+    <string name="tx_a37f51b4dae8" formatted="false">BẢO VỆ THÔNG MINH 4.2</string>
+    <string name="tx_916cfa6cf290" formatted="false">Quyền SMS &amp; nhật ký</string>
+    <string name="tx_19ca736ca4ce" formatted="false">Phát hiện SMS lừa đảo</string>
+    <string name="tx_f26141c1a62a" formatted="false">Bộ lọc SMS</string>
+    <string name="tx_55ff01382374" formatted="false">Hộp thư SMS (bản sao riêng)</string>
+    <string name="tx_adb7070142a1" formatted="false">SMS đi</string>
+    <string name="tx_2b3a539ccb57" formatted="false">SMS đến</string>
+    <string name="tx_f8df2bea26dc" formatted="false">SOS</string>
+    <string name="tx_ee929a8b4663" formatted="false">Sao lưu &amp; khôi phục</string>
+    <string name="tx_d4c791de9c16" formatted="false">Sao lưu lên Drive ngay</string>
+    <string name="tx_83f7f675515c" formatted="false">Sao lưu ngay</string>
+    <string name="tx_ce3f439f84df" formatted="false">Sao lưu thủ công vào tệp</string>
+    <string name="tx_28fc6ed2d4c0" formatted="false">Sao lưu tự động</string>
+    <string name="tx_1509f561f241" formatted="false">Lưu</string>
+    <string name="tx_dd0ae7a5cbcf" formatted="false">Lưu thay đổi</string>
+    <string name="tx_b5c120b316c2" formatted="false">Đã lưu</string>
+    <string name="tx_49c266baaaa7" formatted="false">Tìm</string>
+    <string name="tx_97be6c6051ef" formatted="false">Tìm kiếm &amp; lọc lịch sử</string>
+    <string name="tx_89ae5fd206d4" formatted="false">Tìm kiếm toàn ứng dụng</string>
+    <string name="tx_6731028874a5" formatted="false">Tìm theo tên hoặc số điện thoại</string>
+    <string name="tx_4ee03cf42b8e" formatted="false">Tìm theo số hoặc nội dung SMS</string>
+    <string name="tx_b1da77b59a82" formatted="false">Tìm tên liên hệ, số điện thoại...</string>
+    <string name="tx_0f2faa3a0e1d" formatted="false">Tìm số điện thoại hoặc lý do</string>
+    <string name="tx_e978b00de465" formatted="false">Kết quả tìm kiếm</string>
+    <string name="tx_10d6e2392b1c" formatted="false">Trung tâm bảo mật</string>
+    <string name="tx_a1ab34cd30b2" formatted="false">Bảng điều khiển bảo vệ</string>
+    <string name="tx_2a4c308a7d1a" formatted="false">Cần thiết lập bảo mật</string>
+    <string name="tx_28a876a48aff" formatted="false">Chọn dữ liệu cần xóa</string>
+    <string name="tx_8ab561a206e4" formatted="false">Thiết lập PIN</string>
+    <string name="tx_d87b31debff4" formatted="false">Chỉ xem tin quan trọng</string>
+    <string name="tx_c495f979f1f9" formatted="false">Chỉ im lặng chuông</string>
+    <string name="tx_f06dfba4c769" formatted="false">Tự động hóa thông minh</string>
+    <string name="tx_4140b304d4aa" formatted="false">Đã chuyển sang chỉ dùng PIN</string>
+    <string name="tx_b0459211f9f7" formatted="false">Theo hệ thống</string>
+    <string name="tx_1803f8e925b0" formatted="false">Sàng lọc cuộc gọi</string>
+    <string name="tx_8f0c677d1854" formatted="false">Sáng</string>
+    <string name="tx_922e13fd963f" formatted="false">Sáng, tối hoặc theo hệ thống</string>
+    <string name="tx_5f382a957510" formatted="false">Số điện thoại</string>
+    <string name="tx_86ac231719c0" formatted="false">Số điện thoại (không bắt buộc)</string>
+    <string name="tx_15f80f78d46e" formatted="false">THIẾT LẬP QUYỀN</string>
+    <string name="tx_1ca7a883ec27" formatted="false">THÔNG TIN NHÀ PHÁT TRIỂN</string>
+    <string name="tx_86acffc10bce" formatted="false">Thiết bị sẽ khóa màn hình. Bạn cần mở khóa bằng phương thức bảo mật của Android.</string>
+    <string name="tx_406c88b78fe7" formatted="false">Tệp đã giải mã và cấu trúc hợp lệ. Khôi phục sẽ thay thế danh sách và lịch sử hiện tại. Tiếp tục?</string>
+    <string name="tx_b6bd25f93b9a" formatted="false">Danh sách đang trống.</string>
+    <string name="tx_5b544119c869" formatted="false">Mã khôi phục chỉ dùng một lần.</string>
+    <string name="tx_5f22fef2fcf0" formatted="false">Theo hệ thống</string>
+    <string name="tx_e08e38d426d1" formatted="false">Thiết bị chưa hỗ trợ hoặc chưa thiết lập sinh trắc học</string>
+    <string name="tx_83d79a82cde6" formatted="false">Thiết bị sẽ khóa màn hình. Bạn cần mở khóa bằng phương thức bảo mật của Android.</string>
+    <string name="tx_19db4c5446cf" formatted="false">Thiết lập PIN</string>
+    <string name="tx_6fc16346ad01" formatted="false">Thiết lập chưa được thay đổi.</string>
+    <string name="tx_45b06477dabe" formatted="false">Thiết lập khóa ứng dụng an toàn</string>
+    <string name="tx_a0a005b779e2" formatted="false">Thêm số thủ công</string>
+    <string name="tx_5a02178c5c14" formatted="false">Thêm đầu số chặn</string>
+    <string name="tx_ea44767e2574" formatted="false">Thông tin cá nhân</string>
+    <string name="tx_5672d0592db7" formatted="false">Thông tin lưu trên thiết bị này. Ảnh đại diện không thay đổi logo chính thức VutaCallGuard.</string>
+    <string name="tx_15d2528df020" formatted="false">Thư mục: </string>
+    <string name="tx_781660ae4e44" formatted="false">Thống kê nhật ký theo ngày / tuần / tháng</string>
+    <string name="tx_f2a0f6872241" formatted="false">Thống kê sử dụng</string>
+    <string name="tx_6f9f69c6f642" formatted="false">Thống kê sử dụng &amp; cuộc gọi</string>
+    <string name="tx_ced3e8e84575" formatted="false">Thời gian dùng điện thoại, ứng dụng và cuộc gọi</string>
+    <string name="tx_c7c9fc5a18c7" formatted="false">Thời lượng:</string>
+    <string name="tx_51b1c31ce000" formatted="false">Cảnh báo thời gian</string>
+    <string name="tx_b69e02606239" formatted="false">Tin nhắn mặc định</string>
+    <string name="tx_690829f87a10" formatted="false">Tiếng Việt</string>
+    <string name="tx_c32ac9679df3" formatted="false">Tiếng Việt và English</string>
+    <string name="tx_87a7ae881fae" formatted="false">Tiếp tục</string>
+    <string name="tx_17e897167b30" formatted="false">Toàn bộ</string>
+    <string name="tx_1ae0ffb84596" formatted="false">Trạng thái sao lưu</string>
+    <string name="tx_06f0e210b27d" formatted="false">Tắt</string>
+    <string name="tx_2c3c803f2ee1" formatted="false">Tên hiển thị</string>
+    <string name="tx_eaaab7c0d002" formatted="false">Tên hiển thị, số liên hệ và ảnh đại diện cá nhân</string>
+    <string name="tx_be3ea6c7cdb4" formatted="false">Tên hoặc ghi chú</string>
+    <string name="tx_bbe474929499" formatted="false">Tìm</string>
+    <string name="tx_9d7af106a18b" formatted="false">Tìm kiếm &amp; lọc lịch sử</string>
+    <string name="tx_0000cbd4d157" formatted="false">Tìm kiếm toàn ứng dụng</string>
+    <string name="tx_594bbd17aeda" formatted="false">Tìm kiếm, lọc theo loại và thời gian</string>
+    <string name="tx_e68de81a0af6" formatted="false">Tìm số điện thoại hoặc lý do</string>
+    <string name="tx_e619e13ec145" formatted="false">Tìm theo số hoặc nội dung SMS</string>
+    <string name="tx_0dd6975f8991" formatted="false">Tìm theo tên hoặc số điện thoại</string>
+    <string name="tx_1cafe8f9a32b" formatted="false">Tìm tên liên hệ, số điện thoại...</string>
+    <string name="tx_078ce954e123" formatted="false">Tình trạng quyền, bảo vệ và sự kiện an ninh</string>
+    <string name="tx_3973b04399b0" formatted="false">Tùy chỉnh hồ sơ</string>
+    <string name="tx_49c73a3150d7" formatted="false">Tất cả</string>
+    <string name="tx_3286064e94ab" formatted="false">Tắt</string>
+    <string name="tx_9258fcd84a59" formatted="false">Tắt khóa PIN quản trị? Các thao tác bảo mật sẽ không còn được bảo vệ bằng PIN cho đến khi thiết lập lại.</string>
+    <string name="tx_d9b810bd05ba" formatted="false">Tệp quá lớn (tối đa 100 MB)</string>
+    <string name="tx_035937df3a46" formatted="false">Tệp sao lưu mã hóa AES-GCM</string>
+    <string name="tx_380d3b357ec0" formatted="false">Tệp đã giải mã và cấu trúc hợp lệ. Khôi phục sẽ thay thế danh sách và lịch sử hiện tại. Tiếp tục?</string>
+    <string name="tx_4ac2d2671b2f" formatted="false">Tối</string>
+    <string name="tx_b80365e215f6" formatted="false">TỔNG QUAN BẢO VỆ</string>
+    <string name="tx_0e4bcd2fca69" formatted="false">Tổng quan trạng thái bảo vệ, cuộc gọi, SMS và cảnh báo</string>
+    <string name="tx_7614470cc3b6" formatted="false">Từ chối cuộc gọi</string>
+    <string name="tx_04dcc0445453" formatted="false">Từ chối hoặc chỉ im lặng cuộc gọi</string>
+    <string name="tx_232d25a69d04" formatted="false">Tự động bật/tắt bảo vệ theo giờ</string>
+    <string name="tx_227c4b9ecc78" formatted="false">Tự động hạn chế số lạ theo khung giờ</string>
+    <string name="tx_5189d35e1ce2" formatted="false">Không thể quản lý số điện thoại ẩn.</string>
+    <string name="tx_e91a4ea6d899" formatted="false">Không thể đọc nhật ký cuộc gọi trên thiết bị này.</string>
+    <string name="tx_e0944181f2fd" formatted="false">Không thể lưu ảnh</string>
+    <string name="tx_712da63171e0" formatted="false">Bỏ chặn</string>
+    <string name="tx_1aec444ddd5e" formatted="false">Bỏ chặn toàn bộ</string>
+    <string name="tx_4ac709aa58bc" formatted="false">Mở khóa</string>
+    <string name="tx_b87d6be9c77f" formatted="false">Mở khóa VutaCallGuard</string>
+    <string name="tx_09b3f52f3725" formatted="false">Thống kê sử dụng &amp; cuộc gọi</string>
+    <string name="tx_614580b0901c" formatted="false">Cảnh báo thời gian sử dụng</string>
+    <string name="tx_8675f9212134" formatted="false">Hồ sơ người dùng</string>
+    <string name="tx_e81603e7c396" formatted="false">GIA ĐÌNH VUTACALLGUARD</string>
+    <string name="tx_f25499e9df5c" formatted="false">Tiếng Việt</string>
+    <string name="tx_08baff4d23cb" formatted="false">Xem trạng thái sao lưu</string>
+    <string name="tx_c0212e786d14" formatted="false">VutaCallGuard 5.3.0 • Privacy first</string>
+    <string name="tx_7696a1f11547" formatted="false">VutaCallGuard Security Center</string>
+    <string name="tx_44e3cbbd3eec" formatted="false">Khóa quản trị VutaCallGuard</string>
+    <string name="tx_e7385764b782" formatted="false">Vân tay / Sinh trắc học</string>
+    <string name="tx_dd2e9e844de7" formatted="false">Website: truonganhvu.com</string>
+    <string name="tx_4476e5baf51b" formatted="false">Xem trạng thái sao lưu</string>
+    <string name="tx_6f909a479c95" formatted="false">Xuất báo cáo</string>
+    <string name="tx_d24b006a8867" formatted="false">Xuất nhật ký CSV</string>
+    <string name="tx_ad988d2b7895" formatted="false">Xác thực</string>
+    <string name="tx_f7533b4980ca" formatted="false">Xác thực PIN hoặc sinh trắc học cho thao tác thay đổi thiết lập này.</string>
+    <string name="tx_82efedf73473" formatted="false">Xác thực quản trị</string>
+    <string name="tx_57435a5c8444" formatted="false">Xóa</string>
+    <string name="tx_429ef4fc65da" formatted="false">Xóa lịch sử</string>
+    <string name="tx_9379c26a50b1" formatted="false">Xóa ảnh đại diện</string>
+    <string name="tx_b8b774397ac4" formatted="false">Xử lý cuộc gọi bị chặn</string>
+    <string name="tx_4f707342af8d" formatted="false">Điện thoại: 0918 369 468</string>
+    <string name="tx_bc7e4baa8dd0" formatted="false">Đánh giá rủi ro cuộc gọi bằng quy tắc cục bộ</string>
+    <string name="tx_5c2014bb5294" formatted="false">Đã bật PIN và sinh trắc học</string>
+    <string name="tx_c854444ed14d" formatted="false">Đã chuyển sang chỉ dùng PIN</string>
+    <string name="tx_2cc59d65d822" formatted="false">Đã chặn</string>
+    <string name="tx_0603cb6590f4" formatted="false">Đã chặn toàn bộ ${contacts.size} số.</string>
+    <string name="tx_3096457a3ef7" formatted="false">Đã cấp</string>
+    <string name="tx_a92729616cd1" formatted="false">Đã cấp đủ</string>
+    <string name="tx_d59840fabe0b" formatted="false">Đã cập nhật ảnh đại diện</string>
+    <string name="tx_caf64a90c74c" formatted="false">Đã kết nối thư mục</string>
+    <string name="tx_f8567e0b9c39" formatted="false">Đã kết nối thư mục và lưu mật khẩu mã hóa an toàn trên thiết bị</string>
+    <string name="tx_6379aeba9022" formatted="false">Đã lưu</string>
+    <string name="tx_d35851656fe0" formatted="false">Đã lưu PIN quản trị</string>
+    <string name="tx_c8cc939b3a48" formatted="false">Đã lưu chính sách Caller Intelligence</string>
+    <string name="tx_3d6d24516f1a" formatted="false">Đã lưu chế độ quản lý cuộc gọi</string>
+    <string name="tx_155d79da4e8f" formatted="false">Đã lưu cấu hình Family</string>
+    <string name="tx_adadb1512dde" formatted="false">Đã lưu hồ sơ</string>
+    <string name="tx_120adfbde739" formatted="false">Đã lưu ngưỡng ${h} giờ/ngày</string>
+    <string name="tx_4d34686e5a08" formatted="false">Đã tắt PIN quản trị</string>
+    <string name="tx_5d54c2a1a341" formatted="false">Đóng</string>
+    <string name="tx_b82e598337ad" formatted="false">Đặt mật khẩu cho bản sao lưu</string>
+    <string name="tx_e10db79697aa" formatted="false">Đặt mật khẩu mã hóa cho sao lưu tự động (ít nhất 8 ký tự)</string>
+    <string name="tx_9be0a7abc0a3" formatted="false">Để sau</string>
+    <string name="tx_cea0357e637b" formatted="false">Địa chỉ: NKS - Khu 106/7 Đặng Thị Thanh, Hóc Môn, TP. HCM</string>
+    <string name="tx_3a48c76bfe5b" formatted="false">Ảnh đại diện</string>
+    <string name="tx_ddd9a2c37c00" formatted="false">Ứng dụng kiểm tra định kỳ khi có quyền Usage Access. Cảnh báo không khóa hoặc giới hạn ứng dụng khác.</string>
+    <string name="tx_30382f1206c5" formatted="false">＋ Thêm đầu số</string>
+    <string name="tx_a7295fe1397d" formatted="false">VutaCallGuard</string>
+    <string name="tx_620c8ca2a963" formatted="false">VutaCallGuard Family</string>
+    <string name="tx_f3c5754db531" formatted="false">VutaCallGuard • Security Dashboard</string>
+    <string name="tx_7f70cb86e2b6" formatted="false">Đã bắt đầu sao lưu</string>
+    <string name="tx_9bb829684063" formatted="false">Đã hiểu</string>
+    <string name="tx_bc6507d2565b" formatted="false">Đã lưu lịch bảo vệ</string>
+    <string name="tx_efb9f89e6cdd" formatted="false">Đã lưu quy tắc lọc SMS</string>
+    <string name="tx_f108f69c4b60" formatted="false">Đã lưu quy tắc tự động</string>
+    <string name="tx_aa89298570d7" formatted="false">Đã tạo bản sao lưu mã hóa AES-GCM</string>
+    <string name="tx_c1beace6c64a" formatted="false">Đã xuất CSV</string>
+    <string name="tx_4ad46d0f898f" formatted="false">Đã xuất báo cáo</string>
+    <string name="tx_30a41f143faa" formatted="false">Đã xóa kho SMS</string>
+    <string name="tx_7942e2230d9b" formatted="false">Đã xóa lịch sử thành công.</string>
+    <string name="tx_3ddf72c664f8" formatted="false">Đã đặt lại PIN</string>
+    <string name="tx_ebd4ed7aae78" formatted="false">Đặt lại PIN</string>
+    <string name="tx_8c48ac5fdbc0" formatted="false">Xác nhận bỏ chặn toàn bộ</string>
+    <string name="tx_02f18f7259c0" formatted="false">Xác nhận xóa lịch sử cuộc gọi và SMS</string>
+    <string name="tx_55e209a25b78" formatted="false">Xác nhận xóa</string>
+    <string name="tx_77e5cbe73180" formatted="false">Xác nhận khôi phục</string>
+    <string name="tx_50192802fc83" formatted="false">Xóa bản lưu</string>
+    <string name="tx_2864c7c7a7b5" formatted="false">Xóa bản lưu SMS</string>
+    <string name="tx_8e6b697123c1" formatted="false">Xóa bản lưu tin nhắn?</string>
+    <string name="tx_3259771faa32" formatted="false">Ví dụ: 1900 hoặc 024</string>
+    <string name="tx_82b826b258ad" formatted="false">Vai trò sàng lọc cuộc gọi đã được cấp hoặc không khả dụng.</string>
+    <string name="tx_8fa8512a244b" formatted="false">Đã cập nhật danh sách.</string>
+    <string name="tx_923c7967da0d" formatted="false">Tự động chặn số có rủi ro từ 80/100</string>
+    <string name="tx_e12f75707386" formatted="false">Sau ›</string>
+    <string name="tx_d6502dec1703" formatted="false">Trang sau ›</string>
+    <string name="tx_159c46a9711c" formatted="false">‹ Trang trước</string>
+    <string name="tx_568151e57fd0" formatted="false">‹ Trước</string>
+    <string name="tx_report_period">Báo cáo • %1$s</string>
+    <string name="tx_blocked_summary">Tổng mục bị chặn: %1$d
+Cuộc gọi: %2$d
+SMS: %3$d</string>
+    <string name="tx_history_count">Lịch sử đã chặn (%1$d)</string>
+    <string name="tx_confirm_title">Xác nhận %1$s</string>
+    <string name="tx_delete_saved_title">Xóa bản lưu %1$s?</string>
+    <string name="tx_prefix_added">Đã thêm quy tắc %1$s</string>
+    <string name="tx_contact_blocked">Đã thêm %1$s (%2$s) vào danh sách chặn.</string>
+    <string name="tx_prefix_delete">Xóa quy tắc %1$s?</string>
+    <string name="tx_unblock_confirm">Bỏ chặn / xóa %1$s khỏi danh sách?</string>
+    <string name="tx_clear_blocklist_confirm">Xóa toàn bộ %1$d số khỏi danh sách chặn?</string>
+    <string name="tx_unblock_all_done">Đã bỏ chặn toàn bộ %1$d số.</string>
+    <string name="tx_block_all_done">Đã chặn toàn bộ %1$d số.</string>
+    <string name="tx_block_selected_done">Đã chặn %1$d số đã chọn.</string>
+    <string name="tx_block_all_label">Chặn toàn bộ (%1$d)</string>
+    <string name="tx_contacts_summary">%1$d số điện thoại • Đã chọn: %2$d</string>
+    <string name="tx_contacts_visible">Hiển thị %1$d/%2$d • Đã chọn: %3$d</string>
+    <string name="tx_events_page">%1$d sự kiện • trang %2$d/%3$d • mới nhất trước</string>
+    <string name="tx_results_page">%1$d kết quả • trang %2$d/%3$d</string>
+    <string name="tx_calls_page">%1$d cuộc gọi • trang %2$d/%3$d</string>
+    <string name="tx_sms_page">Trang %1$d/%2$d • %3$d tin • mới nhất trước</string>
+    <string name="tx_call_count">%1$d cuộc gọi • sắp xếp mới nhất trước</string>
+    <string name="tx_call_item">%1$s • %2$s
+Thời lượng: %3$s giây</string>
+    <string name="tx_usage_limit_saved">Đã lưu ngưỡng %1$d giờ/ngày</string>
+    <string name="tx_usage_limit_exceeded">Thời gian đã vượt giới hạn %1$d giờ/ngày</string>
+    <string name="tx_backup_failed">Sao lưu thất bại: %1$s</string>
+    <string name="tx_invalid_data">Dữ liệu không hợp lệ: %1$s</string>
+    <string name="tx_save_settings_failed">Không lưu được thiết lập: %1$s</string>
+    <string name="tx_folder_permission_failed">Không cấp quyền thư mục: %1$s</string>
+    <string name="tx_export_failed">Không thể xuất tệp: %1$s</string>
+    <string name="tx_report_failed">Không thể tạo báo cáo: %1$s</string>
+    <string name="tx_backup_verify_failed">Không thể xác thực bản sao lưu: %1$s</string>
+    <string name="tx_profile_image_failed">Không thể lưu ảnh: %1$s</string>
+    <string name="tx_report_export_failed">Xuất báo cáo thất bại: %1$s</string>
+    <string name="tx_sms_backup_folder_connected">Đã kết nối thư mục và lưu mật khẩu mã hóa an toàn trên thiết bị</string>
+    <string name="tx_drive_backup_queued">Sao lưu Drive đã được xếp hàng. Kết quả xem trong Trạng thái sao lưu.</string>
+    <string name="tx_unblocked">Đã bỏ chặn.</string>
+    <string name="tx_rule_saved">Đã lưu quy tắc tự động</string>
+    <string name="tx_sms_rule_saved">Đã lưu quy tắc lọc SMS</string>
+    <string name="tx_backup_started">Đã bắt đầu sao lưu</string>
+    <string name="tx_folder_connected">Đã kết nối thư mục</string>
+    <string name="tx_folder_not_connected">Chưa kết nối</string>
+    <string name="tx_backup_never_succeeded">Chưa có bản sao lưu thành công</string>
+    <string name="tx_unknown_number">Không rõ</string>
+    <string name="tx_anonymous">Ẩn danh</string>
+    <string name="tx_new_message">Tin nhắn mới</string>
+    <string name="tx_usage_report_heading">THỜI GIAN SỬ DỤNG</string>
+    <string name="tx_usage_total_label">Tổng:</string>
+    <string name="tx_usage_night_label">Ban đêm (22:00–06:00):</string>
+    <string name="tx_unlock_count_label">Số lần mở khóa:</string>
+    <string name="tx_top_apps_heading">ỨNG DỤNG SỬ DỤNG NHIỀU NHẤT</string>
+    <string name="tx_usage_by_day_heading">THỜI GIAN SỬ DỤNG THEO NGÀY</string>
+    <string name="tx_launch_count">%1$d lần mở</string>
+    <string name="tx_generic_success">%1$s thành công.</string>
+    <string name="usage_report_section_usage">THỜI GIAN SỬ DỤNG</string>
+    <string name="usage_report_total_label">Tổng:</string>
+    <string name="usage_report_night_label">Ban đêm (22:00–06:00):</string>
+    <string name="usage_report_unlocks_label">Số lần mở khóa:</string>
+    <string name="usage_report_top_apps">ỨNG DỤNG SỬ DỤNG NHIỀU NHẤT</string>
+    <string name="usage_report_no_data">Chưa có dữ liệu. Hãy sử dụng điện thoại sau khi cấp quyền.</string>
+    <string name="usage_report_section_calls">THỐNG KÊ CUỘC GỌI</string>
+    <string name="usage_report_call_counts">Đến: %1$d • Đi: %2$d • Nhỡ: %3$d • Bị chặn: %4$d</string>
+    <string name="usage_report_call_total">Tổng thời gian: %1$s</string>
+    <string name="usage_report_call_average">Trung bình/cuộc đã kết nối: %1$d giây</string>
+    <string name="usage_report_contacts">LIÊN HỆ GỌI NHIỀU / LÂU</string>
+    <string name="usage_report_contacts_empty">Không có dữ liệu hoặc chưa cấp quyền nhật ký cuộc gọi.</string>
+    <string name="usage_report_contact_line">%1$s (%2$s): %3$d cuộc • %4$s</string>
+    <string name="usage_report_daily">BIỂU ĐỒ THEO NGÀY</string>
+    <string name="usage_report_chart_heading">BIỂU ĐỒ THỜI GIAN THEO NGÀY</string>
+    <string name="usage_report_app_line">%1$d. %2$s: %3$s • %4$d lần mở</string>
+    <string name="usage_report_call_seconds">%1$d phút %2$d giây</string>
+    <string name="tx_dd493b52f09c" formatted="false">Đã bỏ chặn.</string>
+    <string name="tx_e2cfb5d7daeb" formatted="false">Android yêu cầu bạn bật quyền Truy cập dữ liệu sử dụng cho VutaCallGuard. Quyền này giúp thống kê thời gian dùng ứng dụng và số lần mở khóa. Dữ liệu được đọc cục bộ trên thiết bị.</string>
+    <string name="tx_c7756f7433ea" formatted="false">PIN/vân tay hiện bảo vệ VutaCallGuard và các màn hình dữ liệu nhạy cảm bên trong. Android không cho ứng dụng thông thường khóa trực tiếp ứng dụng khác. Muốn giám sát/khóa ứng dụng khác cần quyền Usage Access và Accessibility hoặc triển khai quản trị thiết bị; các quyền này có tác động lớn đến riêng tư và chưa được tự động bật trong bản này.</string>
+    <string name="tx_cc2e1ac69d56" formatted="false">VutaCallGuard không tự ghi âm giả lập. Android hiện đại thường hạn chế quyền truy cập âm thanh cuộc gọi đối với ứng dụng bên thứ ba; khả năng ghi âm hai chiều phụ thuộc phiên bản Android, khu vực, nhà sản xuất và API hệ thống.
+
+Bản 5.0 chưa bật ghi âm tự động vì chưa thể xác nhận API ghi âm hợp lệ trên thiết bị của bạn. Hãy dùng chức năng ghi âm tích hợp của ứng dụng Điện thoại nếu thiết bị hỗ trợ và tuân thủ quy định về sự đồng ý/riêng tư.</string>
+    <string name="tx_c902ef4620f4" formatted="false">Xóa riêng các bản sao cuộc gọi đã lưu trong VutaCallGuard?</string>
+    <string name="tx_69670b3fe317" formatted="false">Xóa riêng toàn bộ tin nhắn SMS đã lưu trong VutaCallGuard?</string>
+    <string name="tx_b2d57363b345" formatted="false">Xóa toàn bộ bản sao cuộc gọi và SMS đã lưu trong VutaCallGuard?</string>
+    <string name="tx_b0aae14ea07d" formatted="false">VutaCallGuard chỉ lưu bản sao riêng. Ứng dụng Tin nhắn hiện tại vẫn gửi/nhận/hiển thị SMS. Không cần đặt VutaCallGuard làm SMS mặc định.</string>
+    <string name="tx_275f8bf05ea4" formatted="false">Dữ liệu gốc trong ứng dụng Điện thoại/Tin nhắn không bị thay đổi. Thao tác không thể hoàn tác.</string>
+    <string name="tx_dcfe22f27a16" formatted="false">Đọc SMS để nhập kho bản sao</string>
+    <string name="tx_d1431694045a" formatted="false">Nhận SMS để tự lưu bản sao mới</string>
+    <string name="tx_0d550c4610b6" formatted="false">Gửi SMS (không cần cho lưu trữ)</string>
+    <string name="tx_31cdd11b06c7" formatted="false">Đọc nhật ký cuộc gọi để lưu bản sao</string>
+    <string name="tx_91b96b75f83c" formatted="false">Nhận MMS (Android/thiết bị có hỗ trợ)</string>
+    <string name="tx_72d9e761a2b1" formatted="false">Nhận WAP Push (Android/thiết bị có hỗ trợ)</string>
+    <string name="tx_recovery_code_display">Lưu mã này ở nơi an toàn. Mã chỉ hiển thị một lần:\n\n%1$s\n\nTạo mã mới sẽ vô hiệu mã cũ.</string>
+    <string name="tx_backup_status_message">%1$s\nTự động: %2$s\nLần thành công gần nhất: %3$s\nChỉ Wi-Fi: %4$s\nTệp: %5$s\nTrạng thái gần nhất: %6$s</string>
+    <string name="tx_310313b64942" formatted="false">Thành công</string>
+    <string name="tx_e68991b78542" formatted="false">Lỗi</string>
+    <string name="tx_47e4981bed72" formatted="false">Chưa chạy</string>
+    <string name="usage_report_pdf_call_total">Tổng giây gọi: %1$d • Trung bình: %2$d giây</string>
+    <string name="usage_report_pdf_contact">%1$s %2$s: %3$d cuộc, %4$d giây</string>
+    <string name="status_protection">Bảo vệ: %1$s</string>
+    <string name="status_default_sms_app">Ứng dụng SMS mặc định: %1$s</string>
+    <string name="status_call_screening">Sàng lọc cuộc gọi: %1$s</string>
+    <string name="status_contacts_permission">Quyền danh bạ: %1$s</string>
+    <string name="status_blocked_counts">Đã chặn: %1$d • Cuộc gọi: %2$d • SMS: %3$d</string>
+    <string name="status_allow_block_counts">Cho phép: %1$d số • Chặn riêng: %2$d số</string>
+    <string name="status_smart_automation">Smart Automation: %1$s</string>
+    <string name="status_security_events">Sự kiện bảo mật: %1$d</string>
+    <string name="status_call_mode_family">Chế độ cuộc gọi: %1$s • Family: %2$s</string>
+    <string name="status_filter_settings">Chặn ngoài danh bạ: %1$s • Số ẩn danh: %2$s</string>
+    <string name="tx_64574184e199" formatted="false">Sinh trắc học</string>
+    <string name="tx_6a57a00a6b28" formatted="false">Xác thực thành công</string>
+    <string name="tx_e6f06fcfdb62" formatted="false">Xác thực để tiếp tục</string>
+    <string name="tx_0ba389d42deb" formatted="false">Đã chọn (Google Drive hoặc nhà cung cấp tệp)</string>
+    <string name="tx_e5f500744210" formatted="false">Chưa chọn</string>
+    <string name="tx_b62345051177" formatted="false">Hàng ngày</string>
+    <string name="tx_e2ff23f17f07" formatted="false">Hàng tuần</string>
+    <string name="tx_2c6b0778eb27" formatted="false">Đã bật sao lưu tự động</string>
+    <string name="tx_057624723e07" formatted="false">Đã tắt sao lưu tự động</string>
+    <string name="tx_e30df5c12902" formatted="false">Bộ phân tích offline nhận diện mẫu OTP, yêu cầu chuyển tiền, giả danh, APK và URL. Tin nhắn vẫn được giữ trong hộp thư; ứng dụng chỉ hiển thị cảnh báo để tránh làm mất SMS hợp lệ. Kết quả có thể sai và không chứng minh tin nhắn là lừa đảo.</string>
+    <string name="tx_5327141db338" formatted="false">Không có SMS phù hợp.</string>
+    <string name="tx_265ab15762e1" formatted="false">Lưu ý: Android không cho ứng dụng SMS không mặc định ngăn tin nhắn được lưu/hiển thị trong ứng dụng SMS chính. VutaCallGuard có thể đánh dấu, lưu riêng và ngừng thông báo riêng khi phát hiện SMS phù hợp.</string>
+    <string name="tx_e0d9449d4bb6" formatted="false">Phân tích hiện tại dùng quy tắc cục bộ, danh sách VIP/blacklist và dấu hiệu định dạng. Đây chưa phải mô hình AI được huấn luyện hoặc xác minh danh tính người gọi.</string>
+    <string name="tx_af53a05e1e15" formatted="false">Quy tắc được đánh giá trực tiếp khi cuộc gọi đến. Không dùng tác vụ nền để quyết định chặn cuộc gọi. VIP và số khẩn cấp vẫn được ưu tiên.</string>
+    <string name="tx_d79db03625a2" formatted="false">Email: contact@truonganhvu.com</string>
+    <string name="family_dashboard_status">Bảo vệ trẻ em: %1$s\nLiên hệ được duyệt: %2$d số\nSố ngoài danh sách: %3$s\nGiới hạn sử dụng cấu hình: %4$d phút/ngày\nKhung giờ nghỉ: %5$s–%6$s\nCài đặt phụ huynh: PIN %7$s</string>
+    <string name="security_dash_protection_on">🟢 BẢO VỆ ĐANG BẬT</string>
+    <string name="security_dash_protection_off">🔴 BẢO VỆ ĐANG TẮT</string>
+    <string name="security_dash_calls_heading">CUỘC GỌI</string>
+    <string name="security_dash_calls_saved">• Đã lưu: %1$d</string>
+    <string name="security_dash_calls_24h">• Trong 24 giờ: %1$d</string>
+    <string name="security_dash_calls_week">• Trong 7 ngày: %1$d</string>
+    <string name="security_dash_calls_missed">• Cuộc gọi nhỡ (bản lưu): %1$d</string>
+    <string name="security_dash_calls_blocked">• Sự kiện bị chặn: %1$d</string>
+    <string name="security_dash_sms_heading">SMS &amp; CẢNH BÁO</string>
+    <string name="security_dash_sms_saved">• SMS đã lưu: %1$d</string>
+    <string name="security_dash_sms_high">• Rủi ro cao (điểm ≥70): %1$d</string>
+    <string name="security_dash_sms_medium">• Cần chú ý (30–69): %1$d</string>
+    <string name="security_dash_security_events">• Sự kiện bảo mật: %1$d</string>
+    <string name="security_dash_lists_heading">DANH SÁCH</string>
+    <string name="security_dash_block_numbers">• Số chặn: %1$d</string>
+    <string name="security_dash_allow_numbers">• Số cho phép: %1$d</string>
+    <string name="security_dash_prefixes">• Đầu số chặn: %1$d</string>
+    <string name="security_dash_permissions_heading">TÌNH TRẠNG QUYỀN</string>
+    <string name="security_dash_call_log">• Nhật ký cuộc gọi: %1$s</string>
+    <string name="security_dash_sms_permission">• SMS: %1$s</string>
+    <string name="security_dash_contacts">• Danh bạ: %1$s</string>
+    <string name="security_dash_screening">• Sàng lọc cuộc gọi: %1$s</string>
+    <string name="security_dash_admin_pin">• PIN quản trị: %1$s</string>
+    <string name="security_dash_note">Lưu ý: số liệu tính trên dữ liệu đã được ứng dụng đồng bộ/lưu; có thể không bao gồm toàn bộ lịch sử hệ thống.</string>
+    <string name="tx_3d2c006baa5e" formatted="false">Cho phép tất cả</string>
+    <string name="tx_cb5d108e8470" formatted="false">Chưa có bản sao lưu thành công</string>
+    <string name="tx_a39a2bfc23d2" formatted="false">Chặn số spam</string>
+    <string name="tx_eaa1bc4d3eed" formatted="false">Chỉ gọi số được duyệt</string>
+    <string name="tx_0ebbc5ff8ac6" formatted="false">Cảnh báo số lạ</string>
+    <string name="tx_74d5ff65701f" formatted="false">Vân tay</string>
+    <string name="tx_ffae86de0503" formatted="false">Đang hạn chế</string>
+    <string name="tx_1fa97a537fac" formatted="false">Theo chế độ cuộc gọi</string>
+    <string name="tx_4e778ccd42ae" formatted="false">Đã bật</string>
+    <string name="tx_e9ccb99f8da3" formatted="false">Chưa bật</string>
+    <string name="tx_774187fc176b" formatted="false">Đã thiết lập</string>
+    <string name="tx_934b05f2d84a" formatted="false">Chưa thiết lập</string>
+    <string name="tx_fc11ccee30a8" formatted="false">7 ngày</string>
+    <string name="tx_b37f06761a0a" formatted="false">30 ngày</string>
+    <string name="tx_7939bf2e3a20" formatted="false">Excel (CSV tương thích Excel)</string>
+    <string name="tx_1d393b0081b6" formatted="false">PDF</string>
+    <string name="tx_e11549dbbb0e" formatted="false">Đổi PIN quản trị</string>
+    <string name="tx_766a003aee85" formatted="false">Thiết lập PIN quản trị</string>
+    <string name="tx_d999fd5e84e9" formatted="false">Kiểm tra sinh trắc học</string>
+    <string name="tx_67431b13491c" formatted="false">Tạo / cấp lại mã khôi phục PIN</string>
+    <string name="tx_74f7c64bd329" formatted="false">Tắt PIN quản trị</string>
+    <string name="tx_909f87ab6646" formatted="false">Thay đổi phương thức xác thực</string>
+    <string name="tx_fae3dddbf9ae" formatted="false">Thêm số được phép</string>
+    <string name="tx_be0c43ba8243" formatted="false">Xem / xóa danh sách</string>
+    <string name="tx_11e2b94681af" formatted="false">Thêm vào danh sách chặn</string>
+    <string name="tx_9e71a6ea2764" formatted="false">Thêm vào danh sách cho phép</string>
+    <string name="tx_209498be7345" formatted="false">Bỏ đánh dấu quan trọng</string>
+    <string name="tx_f438b9fa8ec7" formatted="false">Đánh dấu quan trọng</string>
+    <string name="tx_77e556f7260a" formatted="false">Chỉ sử dụng PIN</string>
+    <string name="tx_1363c7441d26" formatted="false">PIN + vân tay / sinh trắc học</string>
+    <string name="tx_707676202b14" formatted="false">Đang bật</string>
+    <string name="tx_53bfa8b7d5f2" formatted="false">Đang tắt</string>
+    <string name="tx_0e8dda0d94a0" formatted="false">Không có dữ liệu. Hãy sử dụng điện thoại sau khi cấp quyền.</string>
+    <string name="tx_sms_inbox_choice">%1$s • %2$d bản lưu</string>
+    <string name="tx_6d845f7a26ab" formatted="false">Tìm số điện thoại, nhật ký cuộc gọi, SMS và danh sách</string>
+    <string name="tx_c6bb216a23c5" formatted="false">PIN phụ huynh, tự khóa và bảo vệ thiết lập</string>
+    <string name="tx_7b9ece57ffb4" formatted="false">Quản lý cuộc gọi</string>
+    <string name="tx_5a46f521d86b" formatted="false">Chế độ lọc, VIP, số ẩn danh và quyền gọi</string>
+    <string name="tx_22b7cd3fdeaf" formatted="false">Áp dụng cho cuộc gọi/SMS không có số hiển thị</string>
+    <string name="tx_ab45731f6a44" formatted="false">Chặn SMS theo danh sách chặn, số ẩn danh hoặc ngoài danh bạ</string>
+    <string name="tx_5d05ea38da02" formatted="false">Danh sách liên hệ trẻ em</string>
+    <string name="tx_c3102e10af58" formatted="false">Cấp quyền SMS</string>
+    <string name="tx_f0e5c317ff08" formatted="false">Kiểm tra và cấp quyền SMS/nhật ký cần cho bản lưu riêng; không cần SMS mặc định</string>
+    <string name="tx_617dba8076b8" formatted="false">Bật quyền Call Screening của Android</string>
+    <string name="tx_a9ba3bc7730a" formatted="false">Quản lý quyền danh bạ và thông báo</string>
+    <string name="tx_4f6810e40611" formatted="false">Chặn liên hệ từ danh bạ</string>
+    <string name="tx_c5c9566db6f4" formatted="false">Chọn một, nhiều hoặc toàn bộ số trong danh bạ</string>
+    <string name="tx_b90b8cc0a2b6" formatted="false">Nhập số vào danh sách cho phép hoặc chặn</string>
+    <string name="tx_c14ab39eed64" formatted="false">Lưu toàn bộ • phân trang, mới nhất trước • PIN/vân tay</string>
+    <string name="tx_8c52973d347e" formatted="false">Hộp thư có bảo vệ PIN/vân tay</string>
+    <string name="tx_933ffaafb98a" formatted="false">Bản lưu đầy đủ cuộc gọi đi • phân trang</string>
+    <string name="tx_e8607300037f" formatted="false">Nhật ký cuộc gọi tổng hợp</string>
+    <string name="tx_a2ec0d1cefea" formatted="false">Tổng hợp cuộc gọi đến và đi, nhỡ, bị chặn • phân trang</string>
+    <string name="tx_abef905ca7b1" formatted="false">Bản lưu đầy đủ • phân trang, mới nhất trước</string>
+    <string name="tx_d08a778ca7d4" formatted="false">Khóa màn hình điện thoại</string>
+    <string name="tx_a251c4f3e7ec" formatted="false">Cần bật quyền quản trị thiết bị một lần</string>
+    <string name="tx_27532b745986" formatted="false">Khả năng ghi âm cuộc gọi</string>
+    <string name="tx_b1f13b2d3f08" formatted="false">Kiểm tra giới hạn tương thích của Android/nhà sản xuất</string>
+    <string name="tx_7173dc6ae391" formatted="false">PIN/vân tay bảo vệ VutaCallGuard; ứng dụng khác cần quyền đặc biệt</string>
+    <string name="tx_a35248a7369d" formatted="false">Thống kê nhật ký đã chặn theo ngày / tuần / tháng</string>
+    <string name="tx_38e02af23be1" formatted="false">Lưu dữ liệu phân tích ra tệp CSV</string>
+    <string name="tx_6351281b8f41" formatted="false">Xóa nhật ký các mục đã chặn</string>
+    <string name="tx_7aab1b0fd0bf" formatted="false">Xóa kho cuộc gọi &amp; SMS đã lưu</string>
+    <string name="tx_1110689fbba2" formatted="false">Chỉ xóa bản lưu trong ứng dụng sau khi xác thực</string>
+    <string name="home_family_contacts_subtitle">%1$d số được phụ huynh duyệt</string>
+    <string name="home_blocked_numbers_subtitle">%1$d số đang được chặn</string>
+    <string name="home_allowed_numbers_subtitle">%1$d số được ưu tiên nhận</string>
+    <string name="tx_bebd56018c60">CUỘC GỌI</string>
+    <string name="tx_40b601a10ca5">SMS</string>
+    <string name="tx_068b1940ac03">Không xác định</string>
+    <string name="tx_0e9bb817d4f6">Số được cho phép</string>
+    <string name="tx_073afc075121">SMS từ danh sách chặn</string>
+    <string name="tx_6cfec2778be9">SMS không có số hiển thị</string>
+    <string name="tx_a41bddccd516">SMS từ số ngoài danh bạ</string>
+    <string name="tx_f505704c0b03">Không khớp bộ lọc SMS</string>
+    <string name="tx_5ccf1a873b46">Số khẩn cấp – luôn cho phép</string>
+    <string name="tx_7faccb7abfad">Whitelist VIP / Family approved</string>
+    <string name="tx_ae21097bf89c">Đã tắt bảo vệ tự động</string>
+    <string name="tx_3094851745d4">Blacklist</string>
+    <string name="tx_3dc0c4c9b627">Smart Automation: hạn chế số ngoài danh bạ</string>
+    <string name="tx_00801b47a53c">Cảnh báo số lạ (không chặn)</string>
+    <string name="tx_39d9816db20a">Số ẩn danh / Smart Automation</string>
+    <string name="tx_53c0dc7745b0">Cho phép số ẩn danh</string>
+    <string name="tx_79b07556e476">Chưa có trong danh sách được duyệt</string>
+    <string name="tx_1d44a59e1b2e">Không khớp quy tắc chặn</string>
+    <string name="tx_0711a8d636e4">Risk</string>
+    <string name="history_ai_reason">Caller Intelligence: %1$s (%2$d)</string>
+    <string name="history_ai_level_low">Thấp</string>
+    <string name="history_ai_level_medium">Trung bình</string>
+    <string name="history_ai_level_high">Cao</string>
+    <string name="history_ai_level_critical">Nghiêm trọng</string>
+</resources>
